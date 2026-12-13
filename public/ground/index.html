@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ground robotics · PhysIDE</title>
+<link rel="stylesheet" href="/static/site/physide.css">
+<script type="module" src="/static/quadcopter-concept/model-viewer-4.4.0.min.js"></script>
+<style>
+.intro{max-width:48rem;margin-bottom:2rem}
+.pilot{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(1rem,4vw,4rem);align-items:center;padding:2.5rem 0;border-top:1px solid var(--rule);scroll-margin-top:5rem}
+.pilot h2{font-size:clamp(1.75rem,3vw,2.5rem);margin:.55rem 0}
+.pilot p{margin:.8rem 0;line-height:1.5}
+.pilot small,.metrics{font:600 .8rem/1.5 monospace;letter-spacing:.04em;color:var(--muted)}
+.viewer{position:relative;min-width:0}
+.pilot model-viewer{width:100%;aspect-ratio:1.6;height:auto;display:block;border-radius:12px;overflow:hidden;background:#a2b1c2;--poster-color:transparent}
+.viewer button{position:absolute;inset:0;width:100%;height:100%;padding:0;cursor:pointer;border:0;border-radius:12px;overflow:hidden}
+.pilot img{display:block;width:100%;height:100%;object-fit:cover}
+.pilot button span{position:absolute;left:1rem;bottom:1rem;color:white;background:#122232;padding:.65rem 1rem;border-radius:2rem;font:600 .9rem system-ui}
+.links{display:flex;gap:.8rem 1.2rem;align-items:center;flex-wrap:wrap;font-size:.94rem}
+@media(max-width:760px){.pilot{grid-template-columns:1fr;gap:1rem;padding:1.6rem 0}}
+</style></head>
+<body class="public-site"><header class="site-head"><a class="wordmark" href="/">PhysIDE</a>
+<nav class="site-nav" aria-label="Main"><a href="/designs/">Designs</a><a href="/roadmap/">Roadmap</a><a href="/setup/">Setup</a></nav></header>
+<main class="site-main"><div class="intro"><h1>Ground robotics</h1>
+<p class="lede">Follow the same arm from the test bench to a two-legged research platform. Open a model to rotate it or download the Franklin assembly to inspect each joint.</p>
+<p>These six P1 designs are for engineering review. Each package includes STEP geometry, cost estimates, electrical allocations and test sheets. Fabrication and physical performance remain unverified.</p><a href="/ground/ground-p1.pdf">Open all six assembly drawings (PDF) ↗</a></div>
+<nav class="links" aria-label="Choose an assembly"><a href="#actuator-bench">Dynamometer 01</a> <a href="#shared-arm">Reach 06</a> <a href="#wheeled-dog">Rover 16</a> <a href="#dog-with-arm">Rover Reach</a> <a href="#centaur">Centaur 28</a> <a href="#humanoid">Atlas Frame 24</a></nav>
+<article class="pilot" id="actuator-bench">
+<div class="viewer">
+<model-viewer camera-controls touch-action="pan-y" reveal="manual" loading="lazy" alt="Dynamometer 01 CAD assembly" src="/ground/actuator-bench/model.glb" shadow-intensity="1" camera-orbit="42deg 66deg auto" inert tabindex="0"></model-viewer>
+<button type="button" aria-label="Explore Dynamometer 01 in 3D"><img loading="lazy" src="/ground/actuator-bench/preview.webp" alt="Dynamometer 01"><span>Explore in 3D ↗</span></button>
+</div>
+<div><small>03 / P1 &nbsp; · &nbsp; 1 AXIS</small><h2>Dynamometer 01</h2>
+<p class="metrics">760 × 400 × 316 mm &nbsp; · &nbsp; 39 solids</p>
+<p>A replaceable cartridge station, inline torque cell and absorption brake share a shaft at 204 mm.</p><p><strong>Next test</strong> &nbsp;Verify the instrument chain with a traceable reference. Record parasitic drag and zero return.</p>
+<div class="links"><a class="button button-primary" href="/ground/actuator-bench/actuator-bench-p1.fdev.zip" download>Franklin + STEP ↓</a><a href="/ground/actuator-bench/model.glb" download>GLB</a>
+<a href="/ground/actuator-bench/layout.pdf">Drawing</a><a href="/ground/actuator-bench/BUILD.md">Guide</a><a href="/ground/actuator-bench/parts.csv">Parts</a><a href="/ground/actuator-bench/axes.csv">Axes</a><a href="/ground/actuator-bench/motion.json">Motion checks</a> </div></div></article>
+<article class="pilot" id="shared-arm">
+<div class="viewer">
+<model-viewer camera-controls touch-action="pan-y" reveal="manual" loading="lazy" alt="Reach 06 CAD assembly" src="/ground/shared-arm/model.glb" shadow-intensity="1" camera-orbit="42deg 66deg auto" inert tabindex="0"></model-viewer>
+<button type="button" aria-label="Explore Reach 06 in 3D"><img loading="lazy" src="/ground/shared-arm/preview.webp" alt="Reach 06"><span>Explore in 3D ↗</span></button>
+</div>
+<div><small>04 / P1 &nbsp; · &nbsp; 6 AXES</small><h2>Reach 06</h2>
+<p class="metrics">866 × 320 × 412 mm &nbsp; · &nbsp; 94 solids</p>
+<p>Six revolute axes on a table plinth. A removable pin connects a dedicated fixture eye at a 632 mm radius. The 600 mm working pose raises the arm.</p><p><strong>Next test</strong> &nbsp;Measure joint play, link flexure and the load center on a supported fixture. Check retention independently.</p>
+<div class="links"><a class="button button-primary" href="/ground/shared-arm/shared-arm-p1.fdev.zip" download>Franklin + STEP ↓</a><a href="/ground/shared-arm/model.glb" download>GLB</a>
+<a href="/ground/shared-arm/layout.pdf">Drawing</a><a href="/ground/shared-arm/BUILD.md">Guide</a><a href="/ground/shared-arm/parts.csv">Parts</a><a href="/ground/shared-arm/axes.csv">Axes</a><a href="/ground/shared-arm/motion.json">Motion checks</a> <a href="/ground/shared-arm/arm-interface.json">Arm-Interface</a> <a href="/ground/shared-arm/arm-mass.csv">Arm-Mass</a> <a href="/ground/shared-arm/eye-gauge.step">Eye-Gauge</a> <a href="/ground/shared-arm/arm-hardware.csv">Arm-Hardware</a></div></div></article>
+<article class="pilot" id="wheeled-dog">
+<div class="viewer">
+<model-viewer camera-controls touch-action="pan-y" reveal="manual" loading="lazy" alt="Rover 16 CAD assembly" src="/ground/wheeled-dog/model.glb" shadow-intensity="1" camera-orbit="42deg 66deg auto" inert tabindex="0"></model-viewer>
+<button type="button" aria-label="Explore Rover 16 in 3D"><img loading="lazy" src="/ground/wheeled-dog/preview.webp" alt="Rover 16"><span>Explore in 3D ↗</span></button>
+</div>
+<div><small>05 / P1 &nbsp; · &nbsp; 16 AXES</small><h2>Rover 16</h2>
+<p class="metrics">1059 × 965 × 529 mm &nbsp; · &nbsp; 281 solids</p>
+<p>Four rolling pods, each with a lateral hip, pitch hip, knee and wheel axis. The central sled lifts out between the rails.</p><p><strong>Next test</strong> &nbsp;Measure wheel loads and scrub on a level restraint rig. Compare the rolling chassis against the articulated configuration.</p>
+<div class="links"><a class="button button-primary" href="/ground/wheeled-dog/wheeled-dog-p1.fdev.zip" download>Franklin + STEP ↓</a><a href="/ground/wheeled-dog/model.glb" download>GLB</a>
+<a href="/ground/wheeled-dog/layout.pdf">Drawing</a><a href="/ground/wheeled-dog/BUILD.md">Guide</a><a href="/ground/wheeled-dog/parts.csv">Parts</a><a href="/ground/wheeled-dog/axes.csv">Axes</a><a href="/ground/wheeled-dog/motion.json">Motion checks</a> <a href="/ground/wheeled-dog/mass.csv">Mass</a> <a href="/ground/wheeled-dog/mounts.json">Mounts</a></div></div></article>
+<article class="pilot" id="dog-with-arm">
+<div class="viewer">
+<model-viewer camera-controls touch-action="pan-y" reveal="manual" loading="lazy" alt="Rover Reach CAD assembly" src="/ground/dog-with-arm/model.glb" shadow-intensity="1" camera-orbit="42deg 66deg auto" inert tabindex="0"></model-viewer>
+<button type="button" aria-label="Explore Rover Reach in 3D"><img loading="lazy" src="/ground/dog-with-arm/preview.webp" alt="Rover Reach"><span>Explore in 3D ↗</span></button>
+</div>
+<div><small>06 / P1 &nbsp; · &nbsp; 22 AXES</small><h2>Rover Reach</h2>
+<p class="metrics">1415 × 965 × 912 mm &nbsp; · &nbsp; 374 solids</p>
+<p>The same D140 arm sits on a raised forward pedestal. The 220 mm shoulder offset clears the sensing nose in the reference pose.</p><p><strong>Next test</strong> &nbsp;Compare wheel loads with the tool empty and with secured surrogate masses. Separate stationary manipulation from transport tests.</p>
+<div class="links"><a class="button button-primary" href="/ground/dog-with-arm/dog-with-arm-p1.fdev.zip" download>Franklin + STEP ↓</a><a href="/ground/dog-with-arm/model.glb" download>GLB</a>
+<a href="/ground/dog-with-arm/layout.pdf">Drawing</a><a href="/ground/dog-with-arm/BUILD.md">Guide</a><a href="/ground/dog-with-arm/parts.csv">Parts</a><a href="/ground/dog-with-arm/axes.csv">Axes</a><a href="/ground/dog-with-arm/motion.json">Motion checks</a> <a href="/ground/dog-with-arm/mass.csv">Mass</a> <a href="/ground/dog-with-arm/mounts.json">Mounts</a> <a href="/ground/dog-with-arm/arm-interface.json">Arm-Interface</a> <a href="/ground/dog-with-arm/arm-mass.csv">Arm-Mass</a> <a href="/ground/dog-with-arm/eye-gauge.step">Eye-Gauge</a> <a href="/ground/dog-with-arm/arm-hardware.csv">Arm-Hardware</a></div></div></article>
+<article class="pilot" id="centaur">
+<div class="viewer">
+<model-viewer camera-controls touch-action="pan-y" reveal="manual" loading="lazy" alt="Centaur 28 CAD assembly" src="/ground/centaur/model.glb" shadow-intensity="1" camera-orbit="42deg 66deg auto" inert tabindex="0"></model-viewer>
+<button type="button" aria-label="Explore Centaur 28 in 3D"><img loading="lazy" src="/ground/centaur/preview.webp" alt="Centaur 28"><span>Explore in 3D ↗</span></button>
+</div>
+<div><small>07 / P1 &nbsp; · &nbsp; 28 AXES</small><h2>Centaur 28</h2>
+<p class="metrics">1195 × 965 × 1278 mm &nbsp; · &nbsp; 493 solids</p>
+<p>A 440 mm shoulder spacing and fixed crossbeam carry two independent arms above the rolling base.</p><p><strong>Next test</strong> &nbsp;Compare two-arm and asymmetric reactions. Verify tool separation, cable service loops and a clear line of sight from the stereo head.</p>
+<div class="links"><a class="button button-primary" href="/ground/centaur/centaur-p1.fdev.zip" download>Franklin + STEP ↓</a><a href="/ground/centaur/model.glb" download>GLB</a>
+<a href="/ground/centaur/layout.pdf">Drawing</a><a href="/ground/centaur/BUILD.md">Guide</a><a href="/ground/centaur/parts.csv">Parts</a><a href="/ground/centaur/axes.csv">Axes</a><a href="/ground/centaur/motion.json">Motion checks</a> <a href="/ground/centaur/mass.csv">Mass</a> <a href="/ground/centaur/mounts.json">Mounts</a> <a href="/ground/centaur/arm-interface.json">Arm-Interface</a> <a href="/ground/centaur/arm-mass.csv">Arm-Mass</a> <a href="/ground/centaur/eye-gauge.step">Eye-Gauge</a> <a href="/ground/centaur/arm-hardware.csv">Arm-Hardware</a></div></div></article>
+<article class="pilot" id="humanoid">
+<div class="viewer">
+<model-viewer camera-controls touch-action="pan-y" reveal="manual" loading="lazy" alt="Atlas Frame 24 CAD assembly" src="/ground/humanoid/model.glb" shadow-intensity="1" camera-orbit="42deg 66deg auto" inert tabindex="0"></model-viewer>
+<button type="button" aria-label="Explore Atlas Frame 24 in 3D"><img loading="lazy" src="/ground/humanoid/preview.webp" alt="Atlas Frame 24"><span>Explore in 3D ↗</span></button>
+</div>
+<div><small>08 / P1 &nbsp; · &nbsp; 24 AXES</small><h2>Atlas Frame 24</h2>
+<p class="metrics">820 × 595 × 1538 mm &nbsp; · &nbsp; 364 solids</p>
+<p>The upper body transfers to a twelve-axis lower body. Extended research soles bias the support polygon toward the load.</p><p><strong>Next test</strong> &nbsp;Validate the unloaded and extended double-support cases on an external restraint rig. Record individual foot loads and center of pressure.</p>
+<div class="links"><a class="button button-primary" href="/ground/humanoid/humanoid-p1.fdev.zip" download>Franklin + STEP ↓</a><a href="/ground/humanoid/model.glb" download>GLB</a>
+<a href="/ground/humanoid/layout.pdf">Drawing</a><a href="/ground/humanoid/BUILD.md">Guide</a><a href="/ground/humanoid/parts.csv">Parts</a><a href="/ground/humanoid/axes.csv">Axes</a><a href="/ground/humanoid/motion.json">Motion checks</a> <a href="/ground/humanoid/mass.csv">Mass</a> <a href="/ground/humanoid/mounts.json">Mounts</a> <a href="/ground/humanoid/arm-interface.json">Arm-Interface</a> <a href="/ground/humanoid/arm-mass.csv">Arm-Mass</a> <a href="/ground/humanoid/eye-gauge.step">Eye-Gauge</a> <a href="/ground/humanoid/arm-hardware.csv">Arm-Hardware</a> <a href="/ground/humanoid/interfaces.json">Interfaces</a></div></div></article><a href="/ground/geometry.py" download>CadQuery source</a> · <a href="/ground/SHA256SUMS">Checksums</a> · <a href="/ground/LICENSE">License</a></main><script type="module" src="/ground/open.js"></script></body></html>

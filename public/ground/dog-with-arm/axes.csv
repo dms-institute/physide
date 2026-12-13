@@ -1,0 +1,23 @@
+joint,reference,reference_cny,mass_kg,rated_Nm,rated_rpm,model_span_mm,qualified,limit_min_rad,limit_max_rad,diameter_reserve_mm,length_reserve_mm,envelope_status
+rear_right_hip,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.45,0.45,7.72,53.4,bounding spans only
+rear_right_thigh,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.1625,0.325,20.0,12.3,bounding spans only
+rear_right_shin,RS04,1199,1.42,35,50,"[120, 55.7]",False,-1.8,0.9,20.0,58.3,bounding spans only
+rear_right_wheel,"48 V geared wheel module, 160 mm nominal OD",,,,,"[None, None]",False,-6.28,6.28,,,missing reference
+rear_left_hip,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.45,0.45,7.72,53.4,bounding spans only
+rear_left_thigh,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.1625,0.325,20.0,12.3,bounding spans only
+rear_left_shin,RS04,1199,1.42,35,50,"[120, 55.7]",False,-1.8,0.9,20.0,58.3,bounding spans only
+rear_left_wheel,"48 V geared wheel module, 160 mm nominal OD",,,,,"[None, None]",False,-6.28,6.28,,,missing reference
+front_right_hip,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.45,0.45,7.72,53.4,bounding spans only
+front_right_thigh,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.325,0.1625,20.0,12.3,bounding spans only
+front_right_shin,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.9,1.8,20.0,58.3,bounding spans only
+front_right_wheel,"48 V geared wheel module, 160 mm nominal OD",,,,,"[None, None]",False,-6.28,6.28,,,missing reference
+front_left_hip,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.45,0.45,7.72,53.4,bounding spans only
+front_left_thigh,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.325,0.1625,20.0,12.3,bounding spans only
+front_left_shin,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.9,1.8,20.0,58.3,bounding spans only
+front_left_wheel,"48 V geared wheel module, 160 mm nominal OD",,,,,"[None, None]",False,-6.28,6.28,,,missing reference
+arm_yaw,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.57,1.57,15.72,11.4,bounding spans only
+arm_pitch,RS04,1199,1.42,35,50,"[120, 55.7]",False,-1.2,0.15,24.0,88.3,bounding spans only
+arm_roll,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.57,1.57,5.72,9.4,bounding spans only
+arm_elbow,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.8,0.15,11.72,49.4,bounding spans only
+arm_wrist,RS02,699,0.38,7,100,"[78.5, 45.5]",False,-1.2,1.2,9.5,32.5,bounding spans only
+arm_tool,RS02,699,0.38,7,100,"[78.5, 45.5]",False,-1.57,1.57,1.5,2.5,bounding spans only

@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Make a part · PhysIDE</title>
+    <link rel="stylesheet" href="/static/site/physide.css" />
+    <link rel="stylesheet" href="/make/make.css" />
+    <script
+      type="module"
+      src="/static/quadcopter-concept/model-viewer-4.4.0.min.js"
+    ></script>
+    <script type="module" src="/make/make.js"></script>
+  </head>
+  <body class="public-site">
+    <header class="site-head">
+      <a class="wordmark" href="/">PhysIDE</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/make/" aria-current="page">Make</a
+        ><a href="/designs/">Designs</a><a href="/setup/">Studio</a>
+      </nav>
+    </header>
+    <main class="site-main">
+      <p class="section-label">Make / Single parts</p>
+      <h1 id="title">What do you need made?</h1>
+      <p class="lede" id="intro">
+        Size a part for your space or send a sketch. Review the model and final
+        price before you pay.
+      </p>
+      <noscript>Enable JavaScript to configure a part.</noscript>
+      <div id="error" role="alert"></div>
+      <div class="workspace">
+        <section class="visual" aria-label="Part preview">
+          <div class="stage">
+            <div class="tag">
+              01 &nbsp; / &nbsp; <span id="part">Organizer</span>
+            </div>
+            <model-viewer
+              id="viewer"
+              alt="Your part, shown in blue"
+              camera-controls
+              camera-orbit="32deg 58deg auto"
+              shadow-intensity="0.85"
+              interaction-prompt="none"
+              touch-action="pan-y"
+              hidden
+            ></model-viewer>
+            <p id="empty">Preparing preview…</p>
+            <span id="hint" hidden>Drag to rotate · Scroll to zoom</span>
+          </div>
+          <div class="readout" aria-live="polite">
+            <div>
+              <small id="priceLabel">Estimate</small
+              ><strong id="price">—</strong>
+            </div>
+            <div><small>Outer size</small><strong id="size">—</strong></div>
+          </div>
+          <p id="details"></p>
+          <p class="fine">
+            Original Prusa MK4S · One part per order · US delivery<br />We check
+            model closure and build space. Fit and strength still need physical
+            testing.
+          </p>
+        </section>
+        <form id="request">
+          <label
+            >Describe your part
+            <textarea
+              name="brief"
+              maxlength="2000"
+              placeholder="An organizer, 150 × 90 × 30 mm, with 3 compartments"
+            ></textarea>
+          </label>
+          <button type="button" class="link" id="parse">
+            Use dimensions from description
+          </button>
+          <p id="parsed" role="status"></p>
+          <label
+            >Part type
+            <select name="kind">
+              <option value="organizer">Divided organizer</option>
+              <option value="tray">Open tray</option>
+              <option value="spacer">Round spacer</option>
+              <option value="custom">Custom part · shop review</option>
+            </select></label
+          >
+          <fieldset id="dims">
+            <legend>Measurements in mm</legend>
+            <div class="row">
+              <label
+                ><span id="axisX">Width</span
+                ><input name="x" type="number" step="0.1" value="150" required
+              /></label>
+              <label
+                ><span id="axisY">Depth</span
+                ><input name="y" type="number" step="0.1" value="90" required
+              /></label>
+              <label
+                >Height<input
+                  name="z"
+                  type="number"
+                  step="0.1"
+                  value="30"
+                  required
+              /></label>
+            </div>
+            <label id="cells"
+              >Compartments<input
+                name="cells"
+                type="number"
+                value="3"
+                min="2"
+                max="8"
+                required
+            /></label>
+            <small id="wall"
+              >Outside dimensions. Walls, dividers and base are 2 mm
+              thick.</small
+            >
+          </fieldset>
+          <div class="row">
+            <label
+              >Material<select name="material">
+                <option>PLA</option>
+                <option>PETG</option>
+              </select></label
+            >
+            <label
+              >Delivery<select name="option">
+                <option value="print">Print + ship</option>
+                <option value="file">STL download</option>
+              </select></label
+            >
+          </div>
+          <label
+            >Photo or sketch
+            <small>Optional · JPEG, PNG or WebP under 5 MB</small>
+            <input
+              type="file"
+              accept="image/jpeg,image/png,image/webp"
+              name="photo"
+          /></label>
+          <div id="smart" hidden>
+            <button type="button" class="button" id="assist">
+              Read description and sketch with AI
+            </button>
+            <p class="fine">
+              Sends the description and image to the shop’s local model. Confirm
+              every dimension before ordering.
+            </p>
+          </div>
+          <label
+            >Contact email<input
+              type="email"
+              name="email"
+              autocomplete="email"
+              required
+              maxlength="254"
+              placeholder="you@example.com"
+          /></label>
+          <p class="fine">
+            The shop receives your email, description, measurements and
+            reference image for review. Leave sensitive details out of photos.
+            Save the private link on the next screen to track your request.
+          </p>
+          <button class="button button-primary" id="submit">
+            Send for review ↗
+          </button>
+        </form>
+        <section id="order" hidden>
+          <h2 id="state"></h2>
+          <p id="note"></p>
+          <p>Save this private link. Anyone with it can access the order.</p>
+          <button class="button" id="copy">Copy private link</button>
+          <button class="button" id="refresh">Refresh status</button>
+          <p id="notice" role="status"></p>
+          <button class="button button-primary" id="pay" hidden>
+            Pay with Stripe
+          </button>
+          <button class="button button-primary" id="download" hidden>
+            Download STL package
+          </button>
+          <form id="review" hidden>
+            <label
+              >How did it fit?<textarea
+                name="feedback"
+                maxlength="2000"
+                required
+                placeholder="Tell us what worked, what failed and any measured dimensions."
+              ></textarea>
+            </label>
+            <button class="button">Save feedback</button>
+          </form>
+          <p><a href="/make/">Make another part</a></p>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>
+        PhysIDE Make · Preview color is illustrative. The shop confirms material
+        and color during review.
+      </p>
+    </footer>
+  </body>
+</html>

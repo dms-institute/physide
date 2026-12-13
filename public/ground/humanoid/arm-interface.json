@@ -1,0 +1,137 @@
+{
+  "step_sha256": "86c9410b9abb47e0070393dce5be7987f14308f113cfee6321168ee093b35f03",
+  "eye_sha256": "c398ca169a24589cf1acf75a68866f6286e7e21be66ccff2c5c2ad32e34e9f3d",
+  "gauges": [
+    {
+      "arm": "right",
+      "bolt_count": 4,
+      "engagement_mm": [
+        18.0,
+        18.0,
+        18.0,
+        18.0
+      ],
+      "locators": 2,
+      "driver_diameter_mm": 10,
+      "driver_length_mm": 50,
+      "eye_diametral_clearance_mm": 0.6,
+      "lateral_clearance_mm": 2,
+      "pin_center_mm": [
+        632.0,
+        -220,
+        1280
+      ],
+      "horizontal_reach_mm": 632.0,
+      "work_pitch_rad": -0.3195811576716619,
+      "vertical_rise_mm": 198.5547783358538,
+      "checked_poses": [
+        {
+          "joint": "right_pitch",
+          "radians": -0.03994764470895774,
+          "first_collision": null
+        },
+        {
+          "joint": "right_pitch",
+          "radians": -0.07989528941791547,
+          "first_collision": null
+        },
+        {
+          "joint": "right_pitch",
+          "radians": -0.11984293412687322,
+          "first_collision": null
+        },
+        {
+          "joint": "right_pitch",
+          "radians": -0.15979057883583095,
+          "first_collision": null
+        },
+        {
+          "joint": "right_pitch",
+          "radians": -0.19973822354478868,
+          "first_collision": null
+        },
+        {
+          "joint": "right_pitch",
+          "radians": -0.23968586825374644,
+          "first_collision": null
+        },
+        {
+          "joint": "right_pitch",
+          "radians": -0.27963351296270417,
+          "first_collision": null
+        },
+        {
+          "joint": "right_pitch",
+          "radians": -0.3195811576716619,
+          "first_collision": null
+        }
+      ]
+    },
+    {
+      "arm": "left",
+      "bolt_count": 4,
+      "engagement_mm": [
+        18.0,
+        18.0,
+        18.0,
+        18.0
+      ],
+      "locators": 2,
+      "driver_diameter_mm": 10,
+      "driver_length_mm": 50,
+      "eye_diametral_clearance_mm": 0.6,
+      "lateral_clearance_mm": 2,
+      "pin_center_mm": [
+        632.0,
+        220,
+        1280
+      ],
+      "horizontal_reach_mm": 632.0,
+      "work_pitch_rad": -0.3195811576716619,
+      "vertical_rise_mm": 198.5547783358538,
+      "checked_poses": [
+        {
+          "joint": "left_pitch",
+          "radians": -0.03994764470895774,
+          "first_collision": null
+        },
+        {
+          "joint": "left_pitch",
+          "radians": -0.07989528941791547,
+          "first_collision": null
+        },
+        {
+          "joint": "left_pitch",
+          "radians": -0.11984293412687322,
+          "first_collision": null
+        },
+        {
+          "joint": "left_pitch",
+          "radians": -0.15979057883583095,
+          "first_collision": null
+        },
+        {
+          "joint": "left_pitch",
+          "radians": -0.19973822354478868,
+          "first_collision": null
+        },
+        {
+          "joint": "left_pitch",
+          "radians": -0.23968586825374644,
+          "first_collision": null
+        },
+        {
+          "joint": "left_pitch",
+          "radians": -0.27963351296270417,
+          "first_collision": null
+        },
+        {
+          "joint": "left_pitch",
+          "radians": -0.3195811576716619,
+          "first_collision": null
+        }
+      ]
+    }
+  ],
+  "load_qualified": false
+}

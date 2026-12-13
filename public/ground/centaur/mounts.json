@@ -1,0 +1,21 @@
+{
+  "step_sha256": "005ca0a1695d533fbc60c7279df01bb57758c9daf8ac818208eab4a089bcfff0",
+  "connected_groups": 1,
+  "mounts": [
+    {
+      "member": "skid",
+      "mate": "monocoque",
+      "planar_contact_mm2": 5690.522113490001
+    },
+    {
+      "member": "backbone",
+      "mate": "monocoque",
+      "planar_contact_mm2": 2489.0619298297415
+    },
+    {
+      "member": "backbone",
+      "mate": "shoulder_beam",
+      "planar_contact_mm2": 2489.0619298297415
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "stage": "shared-arm",
+  "step_sha256": "d75133683167f8bb971835bbfe231087c82f3aa944eabe1b338acef9ffdad841",
+  "continuous": false,
+  "combined_axes": false,
+  "review_limits_rad": {
+    "arm_yaw": [
+      -1.57,
+      1.57
+    ],
+    "arm_pitch": [
+      -1.2,
+      0.15
+    ],
+    "arm_roll": [
+      -1.57,
+      1.57
+    ],
+    "arm_elbow": [
+      -1.8,
+      0.15
+    ],
+    "arm_wrist": [
+      -1.2,
+      1.2
+    ],
+    "arm_tool": [
+      -1.57,
+      1.57
+    ]
+  },
+  "samples": [
+    {
+      "joint": "arm_yaw",
+      "radians": -1.57,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_yaw",
+      "radians": -0.785,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_yaw",
+      "radians": 0.785,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_yaw",
+      "radians": 1.57,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_pitch",
+      "radians": -1.2,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_pitch",
+      "radians": -0.6,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_pitch",
+      "radians": 0.6,
+      "first_collision": {
+        "moving": 38,
+        "fixed": 17,
+        "overlap_mm3": 26071.88701,
+        "features": [
+          "arm_roll.cartridge",
+          "arm_yaw.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "arm_pitch",
+      "radians": 1.2,
+      "first_collision": {
+        "moving": 38,
+        "fixed": 8,
+        "overlap_mm3": 120.50258,
+        "features": [
+          "arm_roll.cartridge",
+          "arm_dock.D140"
+        ]
+      }
+    },
+    {
+      "joint": "arm_roll",
+      "radians": -1.57,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_roll",
+      "radians": -0.785,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_roll",
+      "radians": 0.785,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_roll",
+      "radians": 1.57,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_elbow",
+      "radians": -1.8,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_elbow",
+      "radians": -0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_elbow",
+      "radians": 0.075,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_elbow",
+      "radians": 0.15,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_wrist",
+      "radians": -1.2,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_wrist",
+      "radians": -0.6,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_wrist",
+      "radians": 0.6,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_wrist",
+      "radians": 1.2,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_tool",
+      "radians": -1.57,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_tool",
+      "radians": -0.785,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_tool",
+      "radians": 0.785,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_tool",
+      "radians": 1.57,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_pitch",
+      "radians": 0.3,
+      "first_collision": {
+        "moving": 38,
+        "fixed": 17,
+        "overlap_mm3": 36.87203,
+        "features": [
+          "arm_roll.cartridge",
+          "arm_yaw.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "arm_pitch",
+      "radians": 0.15,
+      "first_collision": null
+    },
+    {
+      "joint": "arm_pitch",
+      "radians": 0.075,
+      "first_collision": null
+    }
+  ]
+}

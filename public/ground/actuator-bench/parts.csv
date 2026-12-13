@@ -1,0 +1,3 @@
+module,item,quantity,unit_low_USD,unit_high_USD,status
+bench,S / M / L actuator prototypes,1,285,460,baseline allowance
+bench,"fixture, loads, sensors and bench supply",1,210,420,baseline allowance

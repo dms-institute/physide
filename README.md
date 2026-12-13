@@ -18,6 +18,12 @@ Open http://localhost:8080. The Drones workspace uses browser storage for design
 and creates STL and ZIP downloads in the browser. Use HTTPS for a public copy
 so browser cryptography can hash exports.
 
+## Make custom parts
+
+The [Make shop](make/README.md) adds a 3D configurator, quote review, Stripe Checkout,
+private order tracking and a Prusa MK4S workflow. Run its Python service for
+the /make/ page. The static server above serves the rest of the site independently.
+
 ## Host your own site
 
 Publish `public/` at the root of a static HTTPS site. The bundled `_headers`
@@ -28,7 +34,7 @@ run from the checkout and set your own DNS record to the machine running Caddy.
 PHYSIDE_SITE_ADDRESS=hardware.example.org caddy run --config ./Caddyfile
 ```
 
-The site includes no accounts, server-side AI, uploads, or member data. To
+The static catalog works without accounts or a backend. To
 enable email quote drafts for your own operation, set `data-contact-email`
 on the form in `public/build-quote/index.html`. The browser prepares an email
 for the user to review and send.
@@ -69,3 +75,9 @@ blender -b --python-exit-code 1 -P scripts/render-hwr.py -- "$render_work/scenes
 python scripts/update-hwr-renders.py "$render_work/renders"
 python scripts/check-site.py
 ```
+
+## PhysIDE Flight
+
+Open /drones/fly/ on a WebGL 2 phone in landscape. On HTTPS the simulator caches its own assets for offline use after installation. The left stick turns and changes height. The right stick moves horizontally. Use WASD and arrow keys on a keyboard, C to change view and R to retry. A standard gamepad uses A to start, X to switch camera, B to retry and Start to pause or resume. Hide sticks for display mirroring. The simulator uses a generic assisted-hover model. It has no aircraft connection and does not reproduce a specific airframe.
+
+Run `node --test scripts/test-flight.mjs` to verify the course. With esbuild on PATH, `python scripts/flight-portable.py /tmp/PhysIDE-Flight.html` bundles a standalone copy. The local renderer is an esbuild ESM subset of Three.js 0.187.0, licensed under MIT in public/drones/fly/three-LICENSE.txt.

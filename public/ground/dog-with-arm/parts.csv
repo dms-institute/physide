@@ -1,0 +1,16 @@
+module,item,quantity,unit_low_USD,unit_high_USD,status
+dog,L leg actuators,8,130,220,baseline allowance
+dog,M hip abduction actuators,4,95,145,baseline allowance
+dog,"wheel drives, controls and brakes",4,70,125,baseline allowance
+dog,"leg stock, chassis, bearings and docks",1,370,650,baseline allowance
+dog,"pack, charger and power distribution",1,430,690,baseline allowance
+dog,"control computer, cameras, IMU and harness",1,250,530,baseline allowance
+dog_arm_mount,"raised bolt-on adapter, loom, fixed camera",1,140,285,baseline allowance
+arm,L pitch actuator,1,130,220,baseline allowance
+arm,M yaw / upper roll / elbow actuators,3,95,145,baseline allowance
+arm,S wrist actuators,2,60,90,baseline allowance
+arm,"secondary drives, output bearings and guards",1,130,245,baseline allowance
+arm,hold brakes and shoulder spring assemblies,1,90,200,baseline allowance
+arm,"link stock, machined plates and dock",1,125,240,baseline allowance
+arm,"manual pinned fork, eye interface and wrist camera",1,110,210,"prior tool allowance, requote"
+arm,"harness, connectors and sensors",1,75,145,baseline allowance

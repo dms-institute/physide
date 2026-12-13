@@ -14,5 +14,8 @@
 		Strict-Transport-Security "max-age=604800"
 		-Server
 	}
+	reverse_proxy /api/make/* {$MAKE_BACKEND:127.0.0.1:8071} {
+		header_up X-Real-IP {remote_host}
+	}
 	file_server
 }

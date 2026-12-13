@@ -1,0 +1,7 @@
+module,item,quantity,unit_low_USD,unit_high_USD,status
+dog,L leg actuators,8,130,220,baseline allowance
+dog,M hip abduction actuators,4,95,145,baseline allowance
+dog,"wheel drives, controls and brakes",4,70,125,baseline allowance
+dog,"leg stock, chassis, bearings and docks",1,370,650,baseline allowance
+dog,"pack, charger and power distribution",1,430,690,baseline allowance
+dog,"control computer, cameras, IMU and harness",1,250,530,baseline allowance

@@ -1,0 +1,16 @@
+{
+  "step_sha256": "86c9410b9abb47e0070393dce5be7987f14308f113cfee6321168ee093b35f03",
+  "connected_groups": 1,
+  "mounts": [
+    {
+      "member": "backbone",
+      "mate": "bridge",
+      "planar_contact_mm2": 2489.0619298297415
+    },
+    {
+      "member": "backbone",
+      "mate": "shoulder_beam",
+      "planar_contact_mm2": 2489.0619298297415
+    }
+  ]
+}

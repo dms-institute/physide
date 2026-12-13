@@ -1,0 +1,16 @@
+module,item,quantity,unit_low_USD,unit_high_USD,status
+humanoid_lower,L hip actuators,4,130,220,baseline allowance
+humanoid_lower,M hip and ankle actuators,6,95,145,baseline allowance
+humanoid_lower,XL knees,2,200,350,baseline allowance
+humanoid_lower,"pelvis, legs, feet, bearings and guards",1,420,760,baseline allowance
+humanoid_lower,"pack, charger, distribution, computer, IMU, foot and position sensing",1,720,1260,baseline allowance
+torso,fixed spine and structural docks,1,250,450,baseline allowance
+torso,"head, view cameras, branch wiring",1,150,320,baseline allowance
+arm,L pitch actuator,2,130,220,baseline allowance
+arm,M yaw / upper roll / elbow actuators,6,95,145,baseline allowance
+arm,S wrist actuators,4,60,90,baseline allowance
+arm,"secondary drives, output bearings and guards",2,130,245,baseline allowance
+arm,hold brakes and shoulder spring assemblies,2,90,200,baseline allowance
+arm,"link stock, machined plates and dock",2,125,240,baseline allowance
+arm,"manual pinned fork, eye interface and wrist camera",2,110,210,"prior tool allowance, requote"
+arm,"harness, connectors and sensors",2,75,145,baseline allowance

@@ -1,0 +1,2 @@
+joint,reference,reference_cny,mass_kg,rated_Nm,rated_rpm,model_span_mm,qualified,limit_min_rad,limit_max_rad,diameter_reserve_mm,length_reserve_mm,envelope_status
+test_axis,RS04,1199,1.42,35,50,"[120, 55.7]",False,-3.14,3.14,24.0,40.3,bounding spans only

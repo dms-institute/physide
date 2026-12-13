@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#102a32" />
+    <title>PhysIDE Flight · Pine Valley</title>
+    <link rel="stylesheet" href="fly.css" />
+    <link rel="manifest" href="app.webmanifest" />
+    <script type="module" src="fly.mjs"></script>
+  </head>
+  <body>
+    <canvas aria-label="Simulated quadcopter over Pine Valley"></canvas>
+    <header>
+      <a href="/drones/">‹ Drones</a>
+      <strong>FLIGHT <em>SIM</em></strong>
+      <button id="view">Chase</button>
+      <button id="screen">Full screen</button>
+      <button id="pause">Pause</button>
+    </header>
+    <div id="readout">
+      <span id="score"></span><span id="target"></span><span id="time"></span>
+    </div>
+    <div id="cross">+</div>
+    <footer><span id="alt"></span><span id="speed"></span></footer>
+    <div class="pad" id="left"><i></i><small>Turn · Rise</small></div>
+    <div class="pad" id="right"><i></i><small>Slide · Fly</small></div>
+    <div id="actions">
+      <button id="retry">Retry gate +3s</button
+      ><button id="clean">Hide sticks</button>
+    </div>
+    <section id="menu">
+      <div>
+        <p class="label">PHYSIDE &nbsp;/&nbsp; FLIGHT SIM &nbsp; 01</p>
+        <h1 id="title">Pine Valley</h1>
+        <p id="description">
+          Fly through ten rings in order. Aim for the gold ring. Release both
+          sticks to hover.
+        </p>
+        <div class="controls">
+          <p>
+            <b>Left stick</b><br />Turn and climb<br /><small>W A S D</small>
+          </p>
+          <p>
+            <b>Right stick</b><br />Move and slide<br /><small
+              >Arrow keys</small
+            >
+          </p>
+        </div>
+        <p id="device">
+          Landscape works best. Connect a gamepad and press A to start.
+        </p>
+        <button id="go">Start flight →</button
+        ><button id="reset" hidden>Restart</button>
+      </div>
+    </section>
+    <noscript>This simulator requires JavaScript and WebGL 2.</noscript>
+  </body>
+</html>

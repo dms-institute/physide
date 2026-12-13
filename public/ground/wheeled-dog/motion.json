@@ -1,0 +1,674 @@
+{
+  "stage": "wheeled-dog",
+  "step_sha256": "a9e97ad1b2f349625c2c85cb4c842cf6699dd98b560b7060adf99e9031b18c11",
+  "continuous": false,
+  "combined_axes": false,
+  "review_limits_rad": {
+    "rear_right_hip": [
+      -0.45,
+      0.45
+    ],
+    "rear_right_thigh": [
+      -0.1625,
+      0.325
+    ],
+    "rear_right_shin": [
+      -1.8,
+      0.9
+    ],
+    "rear_right_wheel": [
+      -6.28,
+      6.28
+    ],
+    "rear_left_hip": [
+      -0.45,
+      0.45
+    ],
+    "rear_left_thigh": [
+      -0.1625,
+      0.325
+    ],
+    "rear_left_shin": [
+      -1.8,
+      0.9
+    ],
+    "rear_left_wheel": [
+      -6.28,
+      6.28
+    ],
+    "front_right_hip": [
+      -0.45,
+      0.45
+    ],
+    "front_right_thigh": [
+      -0.325,
+      0.1625
+    ],
+    "front_right_shin": [
+      -0.9,
+      1.8
+    ],
+    "front_right_wheel": [
+      -6.28,
+      6.28
+    ],
+    "front_left_hip": [
+      -0.45,
+      0.45
+    ],
+    "front_left_thigh": [
+      -0.325,
+      0.1625
+    ],
+    "front_left_shin": [
+      -0.9,
+      1.8
+    ],
+    "front_left_wheel": [
+      -6.28,
+      6.28
+    ]
+  },
+  "samples": [
+    {
+      "joint": "rear_right_hip",
+      "radians": -0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_hip",
+      "radians": -0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_hip",
+      "radians": 0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_hip",
+      "radians": 0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": -1.3,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": -0.65,
+      "first_collision": {
+        "moving": 49,
+        "fixed": 29,
+        "overlap_mm3": 61.47628,
+        "features": [
+          "rear_right_thigh.femur",
+          "rear_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": 0.65,
+      "first_collision": {
+        "moving": 49,
+        "fixed": 29,
+        "overlap_mm3": 1.90315,
+        "features": [
+          "rear_right_thigh.femur",
+          "rear_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": 1.3,
+      "first_collision": {
+        "moving": 49,
+        "fixed": 29,
+        "overlap_mm3": 1.79465,
+        "features": [
+          "rear_right_thigh.femur",
+          "rear_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_right_shin",
+      "radians": -1.8,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_shin",
+      "radians": -0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_shin",
+      "radians": 0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_shin",
+      "radians": 1.8,
+      "first_collision": {
+        "moving": 60,
+        "fixed": 29,
+        "overlap_mm3": 88.7064,
+        "features": [
+          "rear_right_shin.tibia",
+          "rear_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_right_wheel",
+      "radians": -6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_wheel",
+      "radians": -3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_wheel",
+      "radians": 3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_wheel",
+      "radians": 6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_hip",
+      "radians": -0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_hip",
+      "radians": -0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_hip",
+      "radians": 0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_hip",
+      "radians": 0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": -1.3,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": -0.65,
+      "first_collision": {
+        "moving": 112,
+        "fixed": 92,
+        "overlap_mm3": 61.47628,
+        "features": [
+          "rear_left_thigh.femur",
+          "rear_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": 0.65,
+      "first_collision": {
+        "moving": 112,
+        "fixed": 92,
+        "overlap_mm3": 1.90315,
+        "features": [
+          "rear_left_thigh.femur",
+          "rear_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": 1.3,
+      "first_collision": {
+        "moving": 112,
+        "fixed": 92,
+        "overlap_mm3": 1.79465,
+        "features": [
+          "rear_left_thigh.femur",
+          "rear_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_left_shin",
+      "radians": -1.8,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_shin",
+      "radians": -0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_shin",
+      "radians": 0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_shin",
+      "radians": 1.8,
+      "first_collision": {
+        "moving": 123,
+        "fixed": 92,
+        "overlap_mm3": 88.7064,
+        "features": [
+          "rear_left_shin.tibia",
+          "rear_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_left_wheel",
+      "radians": -6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_wheel",
+      "radians": -3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_wheel",
+      "radians": 3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_wheel",
+      "radians": 6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_hip",
+      "radians": -0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_hip",
+      "radians": -0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_hip",
+      "radians": 0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_hip",
+      "radians": 0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": -1.3,
+      "first_collision": {
+        "moving": 175,
+        "fixed": 155,
+        "overlap_mm3": 1.79465,
+        "features": [
+          "front_right_thigh.femur",
+          "front_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": -0.65,
+      "first_collision": {
+        "moving": 175,
+        "fixed": 155,
+        "overlap_mm3": 1.90315,
+        "features": [
+          "front_right_thigh.femur",
+          "front_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": 0.65,
+      "first_collision": {
+        "moving": 175,
+        "fixed": 155,
+        "overlap_mm3": 61.47628,
+        "features": [
+          "front_right_thigh.femur",
+          "front_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": 1.3,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_shin",
+      "radians": -1.8,
+      "first_collision": {
+        "moving": 186,
+        "fixed": 155,
+        "overlap_mm3": 88.7064,
+        "features": [
+          "front_right_shin.tibia",
+          "front_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_right_shin",
+      "radians": -0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_shin",
+      "radians": 0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_shin",
+      "radians": 1.8,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_wheel",
+      "radians": -6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_wheel",
+      "radians": -3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_wheel",
+      "radians": 3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_wheel",
+      "radians": 6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_hip",
+      "radians": -0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_hip",
+      "radians": -0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_hip",
+      "radians": 0.225,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_hip",
+      "radians": 0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": -1.3,
+      "first_collision": {
+        "moving": 238,
+        "fixed": 218,
+        "overlap_mm3": 1.79465,
+        "features": [
+          "front_left_thigh.femur",
+          "front_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": -0.65,
+      "first_collision": {
+        "moving": 238,
+        "fixed": 218,
+        "overlap_mm3": 1.90315,
+        "features": [
+          "front_left_thigh.femur",
+          "front_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": 0.65,
+      "first_collision": {
+        "moving": 238,
+        "fixed": 218,
+        "overlap_mm3": 61.47628,
+        "features": [
+          "front_left_thigh.femur",
+          "front_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": 1.3,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_shin",
+      "radians": -1.8,
+      "first_collision": {
+        "moving": 249,
+        "fixed": 218,
+        "overlap_mm3": 88.7064,
+        "features": [
+          "front_left_shin.tibia",
+          "front_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_left_shin",
+      "radians": -0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_shin",
+      "radians": 0.9,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_shin",
+      "radians": 1.8,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_wheel",
+      "radians": -6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_wheel",
+      "radians": -3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_wheel",
+      "radians": 3.14,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_wheel",
+      "radians": 6.28,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": -0.325,
+      "first_collision": {
+        "moving": 49,
+        "fixed": 29,
+        "overlap_mm3": 0.03517,
+        "features": [
+          "rear_right_thigh.femur",
+          "rear_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": -0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": -0.08125,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": 0.325,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_thigh",
+      "radians": 0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_right_shin",
+      "radians": 0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": -0.325,
+      "first_collision": {
+        "moving": 112,
+        "fixed": 92,
+        "overlap_mm3": 0.03517,
+        "features": [
+          "rear_left_thigh.femur",
+          "rear_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": -0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": -0.08125,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": 0.325,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_thigh",
+      "radians": 0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "rear_left_shin",
+      "radians": 0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": -0.325,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": -0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": 0.325,
+      "first_collision": {
+        "moving": 175,
+        "fixed": 155,
+        "overlap_mm3": 0.03517,
+        "features": [
+          "front_right_thigh.femur",
+          "front_right_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": 0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_thigh",
+      "radians": 0.08125,
+      "first_collision": null
+    },
+    {
+      "joint": "front_right_shin",
+      "radians": -0.45,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": -0.325,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": -0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": 0.325,
+      "first_collision": {
+        "moving": 238,
+        "fixed": 218,
+        "overlap_mm3": 0.03517,
+        "features": [
+          "front_left_thigh.femur",
+          "front_left_hip.cartridge"
+        ]
+      }
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": 0.1625,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_thigh",
+      "radians": 0.08125,
+      "first_collision": null
+    },
+    {
+      "joint": "front_left_shin",
+      "radians": -0.45,
+      "first_collision": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+feature,reference_geometry,per_arm,total,status
+D140,140 x 140 x 12 mm,1,1,"review, material and tolerance pending"
+dock_bolt,M8 x 32 socket head,4,4,"review, material and tolerance pending"
+dock_washer,8.4 x 16 x 2 mm,4,4,"review, material and tolerance pending"
+insert,"M8 nominal, 12 OD x 22 mm",4,4,"review, material and tolerance pending"
+locator,6 x 18 mm,2,2,"review, material and tolerance pending"
+finger,56 x 14 x 34 mm,2,2,"review, material and tolerance pending"
+pin_bush,10.2 ID x 14 OD x 14 mm,2,2,"review, material and tolerance pending"
+capture_pin,"10 mm nominal, 126 mm under head",1,1,"review, material and tolerance pending"
+lock_washer,10.4 x 20 x 2 mm,1,1,"review, material and tolerance pending"
+lock_nut,"M10 nominal, 17 AF x 10 mm",1,1,"review, material and tolerance pending"

@@ -5,3 +5,8 @@ __pycache__/
 *.pem
 *.key
 *.log
+
+# Local Make operator exports
+job-*/
+*.sqlite3*
+.venv/

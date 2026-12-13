@@ -1,0 +1,11 @@
+{
+  "step_sha256": "a9e97ad1b2f349625c2c85cb4c842cf6699dd98b560b7060adf99e9031b18c11",
+  "connected_groups": 1,
+  "mounts": [
+    {
+      "member": "skid",
+      "mate": "monocoque",
+      "planar_contact_mm2": 5690.522113490001
+    }
+  ]
+}

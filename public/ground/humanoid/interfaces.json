@@ -1,0 +1,41 @@
+{
+  "step_sha256": "86c9410b9abb47e0070393dce5be7987f14308f113cfee6321168ee093b35f03",
+  "checks": [
+    {
+      "joint": "port_yaw",
+      "source_sha256": "405507c7c2abde1f5b5c0e3a40aab4f921d67c3b34506573524a624b07571301",
+      "model_outside_mm3": 0,
+      "probe_count": 8,
+      "probe_diameter_mm": 5,
+      "minimum_radial_clearance_mm": 0.2,
+      "axial_alignment": "centered; connector, shaft and fastening interfaces unresolved"
+    },
+    {
+      "joint": "port_foot",
+      "source_sha256": "405507c7c2abde1f5b5c0e3a40aab4f921d67c3b34506573524a624b07571301",
+      "model_outside_mm3": 0,
+      "probe_count": 4,
+      "probe_diameter_mm": 5,
+      "minimum_radial_clearance_mm": 0.2,
+      "axial_alignment": "centered; connector, shaft and fastening interfaces unresolved"
+    },
+    {
+      "joint": "starboard_yaw",
+      "source_sha256": "405507c7c2abde1f5b5c0e3a40aab4f921d67c3b34506573524a624b07571301",
+      "model_outside_mm3": 0,
+      "probe_count": 8,
+      "probe_diameter_mm": 5,
+      "minimum_radial_clearance_mm": 0.2,
+      "axial_alignment": "centered; connector, shaft and fastening interfaces unresolved"
+    },
+    {
+      "joint": "starboard_foot",
+      "source_sha256": "405507c7c2abde1f5b5c0e3a40aab4f921d67c3b34506573524a624b07571301",
+      "model_outside_mm3": 0,
+      "probe_count": 4,
+      "probe_diameter_mm": 5,
+      "minimum_radial_clearance_mm": 0.2,
+      "axial_alignment": "centered; connector, shaft and fastening interfaces unresolved"
+    }
+  ]
+}

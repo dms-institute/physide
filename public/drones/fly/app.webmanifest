@@ -1,0 +1,17 @@
+{
+  "name": "PhysIDE Flight",
+  "short_name": "Flight",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "theme_color": "#102a32",
+  "background_color": "#102a32",
+  "icons": [
+    {
+      "src": "flight.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    }
+  ]
+}

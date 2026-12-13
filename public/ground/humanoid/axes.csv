@@ -1,0 +1,25 @@
+joint,reference,reference_cny,mass_kg,rated_Nm,rated_rpm,model_span_mm,qualified,limit_min_rad,limit_max_rad,diameter_reserve_mm,length_reserve_mm,envelope_status
+starboard_yaw,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.7,0.7,7.72,7.4,bounding spans only
+starboard_roll,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.1375,0.1375,16.0,20.3,bounding spans only
+starboard_pitch,RS04,1199,1.42,35,50,"[120, 55.7]",False,-1.2,0.275,24.0,80.3,bounding spans only
+starboard_knee,RS04 with secondary stage,1199,1.42,35,50,"[120, 55.7]",False,0,1.8,28.0,78.3,bounding spans only
+starboard_ankle,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.325,0.65,13.72,49.4,bounding spans only
+starboard_foot,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.35,0.35,7.72,7.4,bounding spans only
+port_yaw,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.7,0.7,7.72,7.4,bounding spans only
+port_roll,RS04,1199,1.42,35,50,"[120, 55.7]",False,-0.1375,0.1375,16.0,20.3,bounding spans only
+port_pitch,RS04,1199,1.42,35,50,"[120, 55.7]",False,-1.2,0.275,24.0,80.3,bounding spans only
+port_knee,RS04 with secondary stage,1199,1.42,35,50,"[120, 55.7]",False,0,1.8,28.0,78.3,bounding spans only
+port_ankle,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.325,0.65,13.72,49.4,bounding spans only
+port_foot,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.35,0.35,7.72,7.4,bounding spans only
+right_yaw,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.57,0.3925,15.72,11.4,bounding spans only
+right_pitch,RS04,1199,1.42,35,50,"[120, 55.7]",False,-1.2,0.15,24.0,88.3,bounding spans only
+right_roll,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.57,1.57,5.72,9.4,bounding spans only
+right_elbow,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.8,0.15,11.72,49.4,bounding spans only
+right_wrist,RS02,699,0.38,7,100,"[78.5, 45.5]",False,-1.2,1.2,9.5,32.5,bounding spans only
+right_tool,RS02,699,0.38,7,100,"[78.5, 45.5]",False,-1.57,1.57,1.5,2.5,bounding spans only
+left_yaw,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-0.3925,1.57,15.72,11.4,bounding spans only
+left_pitch,RS04,1199,1.42,35,50,"[120, 55.7]",False,-1.2,0.15,24.0,88.3,bounding spans only
+left_roll,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.57,1.57,5.72,9.4,bounding spans only
+left_elbow,RS03,999,0.9,21,100,"[100.28, 56.6]",False,-1.8,0.15,11.72,49.4,bounding spans only
+left_wrist,RS02,699,0.38,7,100,"[78.5, 45.5]",False,-1.2,1.2,9.5,32.5,bounding spans only
+left_tool,RS02,699,0.38,7,100,"[78.5, 45.5]",False,-1.57,1.57,1.5,2.5,bounding spans only
