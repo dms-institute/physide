@@ -4,7 +4,7 @@
   "designs": [
     {
       "id": "wren-4",
-      "title": "Small Drone v0.1",
+      "title": "Drone Small v0.1",
       "summary": "Budget camera quadcopter",
       "version": "0.1.0",
       "author": "david@dmsinstitute.org",
@@ -12,9 +12,9 @@
       "page_url": "../../package/wren-4/",
       "preview": {
         "url": "wren-4-studio-v01.webp",
-        "alt": "Wren-4 quadcopter with four propellers and a camera mount"
+        "alt": "Drone Small quadcopter with four propellers and a camera mount"
       },
-      "assembly_guide_url": "wren-4-assembly-guide.md",
+      "assembly_guide_url": "drone-small-build.md",
       "package": {
         "url": "fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6.fdev.zip",
         "bytes": 2946756,
