@@ -1,0 +1,25 @@
+{
+  "estimated_hover_rpm_by_assumed_CT": {
+    "0.08": [
+      18487,
+      20303,
+      18497,
+      20321
+    ],
+    "0.12": [
+      15094,
+      16577,
+      15103,
+      16592
+    ],
+    "0.16": [
+      13072,
+      14356,
+      13079,
+      14369
+    ]
+  },
+  "physical_validation": false,
+  "source_sha256": "0fa1f950985e0e88480b649ce021e0771d4dbff1fc0177e80e9a9fb95a5685da",
+  "limits": "10 Hz command replay. Assumed static thrust coefficients, 75 ms lag, 1.225 kg/m3, no inflow. Not calibrated or coupled to flight control."
+}
