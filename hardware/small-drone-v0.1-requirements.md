@@ -1,6 +1,6 @@
-# Small Drone — next prototype requirements
+# Drone Small — next prototype requirements
 
-Owner decision: 2026-12-13. Applies to the next Wren-4 / Small Drone revision.
+Owner decision: 2026-12-13. Applies to the next Drone Small revision.
 The published v0.1 device package is an immutable historical baseline; this document supersedes its 600-second endurance target for future development, not its recorded evidence.
 
 ## Hard requirements
@@ -31,4 +31,4 @@ The [v0.1 flight screen](small-drone-v0.1/evidence/reports/flight-screen.json) c
 
 Status: **open; not physically validated**.
 
-Update the source Franklin requirement and regenerate the flight analysis, requirements report and hashed release artifacts for the next revision. Do not manually edit historical generated reports or mark them as passed.
+The [next revision](drone-small/README.md) derives a 1,200 s Franklin input, checks the model and records simulation evidence separately. Fabrication and flight acceptance remain open.
