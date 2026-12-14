@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-14",
+  "status": "engineering review only",
+  "order_ready": false,
+  "physical_validation": false,
+  "flight_simulation_rerun": false,
+  "source_package_available": false,
+  "mass_budget_g": 238,
+  "mass_margin_to_250g": 12,
+  "aircraft_and_spare_pack_subtotal_usd": 173.14,
+  "estimated_total_usd": 232.33,
+  "checkout_assumptions": {
+    "charger": 25.99,
+    "adapter": 3,
+    "shipping": 15,
+    "tax_rate": 0.07
+  },
+  "energy_screen": {
+    "nominal_pack_wh": 16.72,
+    "cases": [
+      {
+        "name": "nominal",
+        "usable_wh": 12.038400000000001,
+        "max_average_w_for_15_min": 48.153600000000004
+      },
+      {
+        "name": "adverse",
+        "usable_wh": 10.700800000000001,
+        "max_average_w_for_15_min": 42.803200000000004
+      }
+    ]
+  },
+  "items": [
+    {
+      "item": "Controller candidate: MicoAir743v2-AIO-35A",
+      "quantity": 1,
+      "mass_per_item_g": 10,
+      "unit_usd": 63.99,
+      "evidence": "listed by RoboFusion; ArduPilot target documented"
+    },
+    {
+      "item": "DarwinFPV 1504 2300KV motors",
+      "quantity": 4,
+      "mass_per_item_g": 12,
+      "unit_usd": 6.99,
+      "evidence": "mass and price allowance; exact prop test not available"
+    },
+    {
+      "item": "4-inch propeller set",
+      "quantity": 1,
+      "mass_per_item_g": 12,
+      "unit_usd": 3.99,
+      "evidence": "allowance"
+    },
+    {
+      "item": "MicoAir MG-A01 GNSS/compass",
+      "quantity": 1,
+      "mass_per_item_g": 12,
+      "unit_usd": 15.9,
+      "evidence": "manufacturer mass; RoboFusion listing"
+    },
+    {
+      "item": "Seeed XIAO ESP32-S3 Sense",
+      "quantity": 1,
+      "mass_per_item_g": 8,
+      "unit_usd": 13.9,
+      "evidence": "mass/price allowance; camera revision not verified"
+    },
+    {
+      "item": "Frame",
+      "quantity": 1,
+      "mass_per_item_g": 35,
+      "unit_usd": 0,
+      "evidence": "unverified PETG mass; structure not qualified; cost in miscellaneous"
+    },
+    {
+      "item": "Wiring, fasteners, restraint, miscellaneous",
+      "quantity": 1,
+      "mass_per_item_g": 15,
+      "unit_usd": 12,
+      "evidence": "allowance"
+    },
+    {
+      "item": "GNB 4S 1100 mAh LiHV XT30 (two-pack)",
+      "quantity": 1,
+      "mass_per_item_g": 88,
+      "unit_usd": 35.4,
+      "evidence": "one onboard, second spare; manufacturer shop listing; shipping not verified"
+    },
+    {
+      "item": "Integration allowance",
+      "quantity": 1,
+      "mass_per_item_g": 10,
+      "unit_usd": 0,
+      "evidence": "not a verified allowance for guards, independent receiver, or Remote ID"
+    }
+  ]
+}
