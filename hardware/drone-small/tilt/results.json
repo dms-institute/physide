@@ -1,0 +1,17 @@
+{
+  "angles_degrees": [
+    0,
+    90
+  ],
+  "samples": 91,
+  "solid_petg_g": 8.389983028452326,
+  "nominal_ground_clearance_mm": 7.183124050316131,
+  "collision_pairs_checked": [
+    "camera/fork",
+    "saddle/fork",
+    "camera/frame",
+    "saddle/frame"
+  ],
+  "physical_validation": false,
+  "limitations": "Box camera only. Check antenna, pivot hardware, fasteners, flex, focus, wiring, shell and straps on a mock-up. No powered servo modeled."
+}
