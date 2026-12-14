@@ -1,0 +1,194 @@
+{
+  "title": "Drone Small",
+  "footer": "DESIGN REVIEW     /     v0.1 CAD     \u2022     No physical validation     \u2022     Keep props off for bench checks",
+  "traveler": "ba0b68a96bc92bdb57eadbbc5f73ccc0ae6284dacdabe016043e45cf60ced743",
+  "steps": {
+    "1": [
+      {
+        "items": [
+          "unibody_frame",
+          "wiring_harness"
+        ],
+        "title": "Start with the lower plate",
+        "body": "Orient the four camera holes toward the nose. Dry-fit the wiring route before adding hardware. The harness has no 3D mesh."
+      }
+    ],
+    "2": [
+      {
+        "items": [
+          "aft_carrier",
+          "aft_carrier_screw_1",
+          "aft_carrier_screw_2",
+          "standoff_1",
+          "standoff_2",
+          "standoff_3",
+          "standoff_4",
+          "standoff_5",
+          "standoff_bot_screw_1",
+          "standoff_bot_screw_2",
+          "standoff_bot_screw_3",
+          "standoff_bot_screw_4",
+          "standoff_bot_screw_5"
+        ],
+        "title": "Fit the frame supports",
+        "body": "Check the five 26 mm standoffs and rear carrier. Use the short screws only where the mechanical drawing calls for them."
+      },
+      {
+        "items": [
+          "motor_1",
+          "motor_2",
+          "motor_3",
+          "motor_4",
+          "motor_screw_1",
+          "motor_screw_10",
+          "motor_screw_11",
+          "motor_screw_12",
+          "motor_screw_13",
+          "motor_screw_14",
+          "motor_screw_15",
+          "motor_screw_16",
+          "motor_screw_2",
+          "motor_screw_3",
+          "motor_screw_4",
+          "motor_screw_5",
+          "motor_screw_6",
+          "motor_screw_7",
+          "motor_screw_8",
+          "motor_screw_9"
+        ],
+        "title": "Mount all four motors",
+        "body": "Use four M2 \u00d7 4 screws per motor. Check clearance to the windings and turn each bell by hand. Leave all propellers off."
+      },
+      {
+        "items": [
+          "gimbal_damper_screw_1",
+          "gimbal_damper_screw_2",
+          "gimbal_damper_screw_3",
+          "gimbal_damper_screw_4",
+          "skid_screw_1",
+          "skid_screw_2",
+          "skid_screw_3",
+          "skid_screw_4",
+          "stack_screw_1",
+          "stack_screw_2",
+          "stack_screw_3",
+          "stack_screw_4",
+          "stack_spacer_1",
+          "stack_spacer_2",
+          "stack_spacer_3",
+          "stack_spacer_4"
+        ],
+        "title": "Prepare the stack",
+        "body": "Check the four spacers against the controller holes. Lay out the camera and skid hardware. Do not tighten against bare carbon."
+      }
+    ],
+    "3": [
+      {
+        "items": [
+          "fc_aio",
+          "stack_nut_1",
+          "stack_nut_2",
+          "stack_nut_3",
+          "stack_nut_4"
+        ],
+        "title": "Seat the flight controller",
+        "body": "Keep the board insulated. Confirm the arrow, USB access and motor pad assignments before soldering. Keep the battery unplugged."
+      },
+      {
+        "items": [
+          "bus_capacitor",
+          "buzzer",
+          "radio_receiver",
+          "xt30_host"
+        ],
+        "title": "Check the electrical layout",
+        "body": "Identify the XT30, capacitor, buzzer and receiver. Meter the polarity and confirm the 5 V rail against the exact board diagram."
+      },
+      {
+        "items": [
+          "cable_clip_port",
+          "cable_clip_stbd",
+          "gimbal_damper_mount",
+          "landing_skid_left",
+          "landing_skid_right",
+          "top_plate"
+        ],
+        "title": "Close the frame",
+        "body": "Fit both skids and the nose support. Route cables through the clips. Check for pinched leads before seating the upper plate."
+      }
+    ],
+    "4": [
+      {
+        "items": [
+          "antenna_mount",
+          "antenna_mount_screw_1",
+          "battery_strap_2",
+          "camera_cradle",
+          "standoff_top_screw_1",
+          "standoff_top_screw_2",
+          "standoff_top_screw_5",
+          "xt30_pack"
+        ],
+        "title": "Fit the camera cradle",
+        "body": "The archived design shows a fixed cradle. For downward views, substitute the manual hinge and its fasteners from the tilt supplement."
+      }
+    ],
+    "5": [
+      {
+        "items": [
+          "battery_strap_1",
+          "gimbal_mount_screw_1",
+          "gimbal_mount_screw_2",
+          "rc_antenna"
+        ],
+        "title": "Route the antenna",
+        "body": "Secure the antenna clear of carbon and the propeller arcs. Thread both battery straps before installing the pack."
+      }
+    ],
+    "6": [
+      {
+        "items": [
+          "battery",
+          "camera"
+        ],
+        "title": "Check camera clearance",
+        "body": "Secure the camera without covering its lens. Check the antenna and wire loop. Use a disconnected pack to check balance."
+      }
+    ],
+    "7": [
+      {
+        "items": [
+          "canopy"
+        ],
+        "title": "Trial-fit the canopy",
+        "body": "Check the barometer vent, cable bends and USB access. Remove the shell if anything presses on the electronics."
+      }
+    ],
+    "8": [
+      {
+        "items": [
+          "standoff_top_screw_3",
+          "standoff_top_screw_4"
+        ],
+        "title": "Inspect the closed frame",
+        "body": "Confirm the two longer top screws. Leave the propellers off for calibration, motor mapping and all failsafe checks."
+      }
+    ]
+  },
+  "defer": [
+    "propeller_1",
+    "propeller_2",
+    "propeller_3",
+    "propeller_4",
+    "prop_screw_1",
+    "prop_screw_2",
+    "prop_screw_3",
+    "prop_screw_4",
+    "prop_screw_5",
+    "prop_screw_6",
+    "prop_screw_7",
+    "prop_screw_8"
+  ],
+  "final_title": "Final configuration",
+  "final_note": "Visual reference only. After all checks, disconnect power. Viewed from above, motors 1 and 2 turn counterclockwise. Motors 3 and 4 turn clockwise."
+}
