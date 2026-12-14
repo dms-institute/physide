@@ -95,14 +95,21 @@ print("CAD", checks, "Board", firm["summary"])
 if "--design-only" in sys.argv:
     sys.exit()
 runs = {}
-for case in ["land", "low", "radio", "endurance", "wind"]:
+for case in ["land", "low", "radio", "endurance", "wind", "hold", "hold-wind"]:
     r = read(root / (case + ".json"))
     require(
         r["case"] == case and r["passed"] and r["readback"]["ARMING_SKIPCHK"] == 0, case
     )
+    if case.startswith("hold"):
+        require(
+            r["max_drift_m"] < 5
+            and r["readback"]["GPS1_TYPE"] == 1
+            and r["readback"]["COMPASS_ENABLE"] == 1,
+            "position",
+        )
     samples = [x for x in r["trace"] if x[2] and x[3] > 0.5]
     duration = round(samples[-1][0] - samples[0][0], 2)
-    if case == "endurance":
+    if case in ("endurance", "hold"):
         require(duration >= 1200 and r["battery"][-1][-1] >= 20, "duration")
     runs[case] = {
         k: r[k]
