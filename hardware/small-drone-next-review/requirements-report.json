@@ -1,0 +1,25 @@
+{
+  "open_checks": [
+    "CAD fit and CG",
+    "frame stiffness and fatigue",
+    "pack and connector current/thermal validation",
+    "measured propulsion efficiency",
+    "controller stability",
+    "physical flight"
+  ],
+  "physical_validation": false,
+  "prototype_status": "engineering review only; not approved for flight or fabrication",
+  "requirements": [
+    {
+      "id": "REQ-ENDURANCE-001",
+      "minimum_actual_seconds": 1200,
+      "reason": "Requires repeatable physical flight with operating camera and safe landing reserve.",
+      "status": "missing"
+    },
+    {
+      "id": "REQ-CAMERA-001",
+      "reason": "Camera included in historical BOM; operation unverified.",
+      "status": "missing"
+    }
+  ]
+}
