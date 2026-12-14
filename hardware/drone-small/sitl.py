@@ -105,6 +105,7 @@ def run(tmp, case):
         landed = False
         origin = None
         drift = 0
+        motors = []
         events = []
         battery = []
         deadline = time.monotonic() + (360 if case == "endurance" else 65)
@@ -126,6 +127,13 @@ def run(tmp, case):
                         + (0.815 * (msg.lng - origin[1])) ** 2
                     )
                     ** 0.5,
+                )
+            if typ == "SERVO_OUTPUT_RAW" and msg.port == 0:
+                motors.append(
+                    [
+                        msg.time_usec / 1e6,
+                        *[getattr(msg, f"servo{i}_raw") for i in range(1, 5)],
+                    ]
                 )
             if typ == "SYS_STATUS" and (not battery or t - battery[-1][0] >= 1):
                 battery.append(
@@ -206,6 +214,7 @@ def run(tmp, case):
             )
         return dict(
             max_drift_m=round(drift, 2) if origin else None,
+            motors=motors,
             readback=actual,
             events=events,
             battery=battery,
