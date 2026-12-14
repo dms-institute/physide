@@ -1,0 +1,13 @@
+--- a/src/physical_agent/sim/aerial.py
++++ b/src/physical_agent/sim/aerial.py
+@@ -483,8 +483,8 @@
+     # so the same controller scales with the selected mass and inertia.
+     position_kp = np.array([1.6, 1.6, 3.2])
+     velocity_kd = np.array([2.5, 2.5, 3.4])
+-    attitude_kp = np.array([18.0, 18.0, 10.0])
+-    angular_rate_kd = np.array([7.0, 7.0, 4.5])
++    attitude_kp = np.array([70.0, 70.0, 10.0])
++    angular_rate_kd = np.array([12.0, 12.0, 4.5])
+     motor_time_constant_s = 0.075
+     attitude_actuator_time_constant_s = 0.090
+     maximum_horizontal_acceleration_m_s2 = 4.0
