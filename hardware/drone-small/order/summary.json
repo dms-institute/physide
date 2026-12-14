@@ -1,0 +1,65 @@
+{
+  "order_ready": false,
+  "physical_validation": false,
+  "subtotal_usd": 237.88,
+  "445": {
+    "hold": {
+      "air_s": 1213.0,
+      "drift_m": 0.15,
+      "remaining_percent": 30
+    },
+    "sitl_propulsion_load_factor": 1,
+    "sitl_mean_W": 91.29,
+    "hold-wind": {
+      "air_s": 18.2,
+      "drift_m": 0.15,
+      "remaining_percent": 98
+    },
+    "power_W": 91.83,
+    "limit_W": 93.312,
+    "minutes": {
+      "0.9 availability, 1 load": 20.32,
+      "0.9 availability, 1.1 load": 18.47,
+      "0.8 availability, 1 load": 18.06,
+      "0.8 availability, 1.1 load": 16.42
+    },
+    "grams_per_motor": [
+      100.84,
+      121.66
+    ],
+    "static_rpm_CT_012": [
+      14899,
+      16365
+    ]
+  },
+  "405": {
+    "hold": {
+      "air_s": 1213.5,
+      "drift_m": 0.14,
+      "remaining_percent": 34
+    },
+    "sitl_propulsion_load_factor": 1.1,
+    "sitl_mean_W": 87.32,
+    "hold-wind": {
+      "air_s": 18.5,
+      "drift_m": 0.15,
+      "remaining_percent": 98
+    },
+    "power_W": 80.16,
+    "limit_W": 93.312,
+    "minutes": {
+      "0.9 availability, 1 load": 23.28,
+      "0.9 availability, 1.1 load": 21.17,
+      "0.8 availability, 1 load": 20.7,
+      "0.8 availability, 1.1 load": 18.81
+    },
+    "grams_per_motor": [
+      91.78,
+      110.72
+    ],
+    "static_rpm_CT_012": [
+      14214,
+      15612
+    ]
+  }
+}
