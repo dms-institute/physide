@@ -8,13 +8,13 @@
   "hashes": {
     "controller.patch": "c05707a2eeca7d6f008bdb8e7622e982d9cef131ad6a193b8471260d89c22aaa",
     "drone-small.design.json": "925d930faab698152856554c714e67125abc688b81e6f405480a7314244601fe",
-    "experiment.json": "97a4e6d8c7d9e26cd5d1378f69dd9b2caf9e0825847b38bbd10e5dc3fcb43ffd",
+    "experiment.json": "e2b8b36182bbe9a973a879b988a461ed0cd5d4d6d9336fdb8a840b1ef1939fcb",
     "model.json": "df2467cf36778c454e2a6a8db08e13c8e7917bf7c907fe12a1f190b5edd69d4c",
-    "report.json": "60e7233a7f771e6c8ab1bcf1f332b41d0203735e66ac546f26824f64b096c2c9",
+    "report.json": "0a8284f16ebbcc62d3b26db06a0d577815d97f24f02ea9c1c46b10358b1618c4",
     "review.param": "5b9512d15222ec17915312c3e6959a856114ac963c4d18d9f243e907fe7f15bd",
-    "screen.py": "24b120c9714405612c4534fa4b430f422b1520f572ffbfed89cd103114b8dc09",
-    "sitl.py": "3a37d3cefbd8b4f349156554d7a0dfe75a7386bca39f720f965c466f9a2b6b53",
-    "verify.py": "b6c8d4928f9302e950743c0ab05e9ffe7515f292ff6c739dfbe1b826ec548733"
+    "screen.py": "fe609527c942e6a937a52280d0f9620a869a2abe3fa7307373f6580c28ce7542",
+    "sitl.py": "9dc45af671d9088d1ef15f130fb49f863ef9d3fc12490d2bcdbc3323791275d3",
+    "verify.py": "047c654874138d52daf28c75bbf62ec31aecd68a5248a44ff5a5154e6d0ae5b5"
   },
   "physical_validation": false,
   "product": "Drone Small",
@@ -126,6 +126,366 @@
       },
       "seconds_above_half_m": 1213.4,
       "trace_file_sha256": "b47521c0f05c2c495018e9f07122ec482a91a37f788083015877b83d0a3671fa"
+    },
+    "hold": {
+      "disarmed": true,
+      "events": [
+        [
+          4.35,
+          "EKF3 IMU0 initialised"
+        ],
+        [
+          4.35,
+          "EKF3 IMU1 initialised"
+        ],
+        [
+          4.35,
+          "AHRS: EKF3 active"
+        ],
+        [
+          5.75,
+          "EKF3 IMU0 tilt alignment complete"
+        ],
+        [
+          5.75,
+          "EKF3 IMU1 tilt alignment complete"
+        ],
+        [
+          5.85,
+          "EKF3 IMU0 MAG0 initial yaw alignment complete"
+        ],
+        [
+          5.85,
+          "EKF3 IMU1 MAG0 initial yaw alignment complete"
+        ],
+        [
+          9.75,
+          "GPS 1: probing for u-blox at 230400 baud"
+        ],
+        [
+          9.75,
+          "GPS 1: detected u-blox"
+        ],
+        [
+          19.95,
+          "EKF3 IMU0 origin set"
+        ],
+        [
+          19.95,
+          "Field Elevation Set: 584m"
+        ],
+        [
+          20.15,
+          "EKF3 IMU1 origin set"
+        ],
+        [
+          28.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          29.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          30.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          30.35,
+          "PreArm: Need Position Estimate"
+        ],
+        [
+          31.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          32.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          33.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          34.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          35.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          36.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          37.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          38.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          39.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          40.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          41.05,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          41.55,
+          "EKF3 IMU0 is using GPS"
+        ],
+        [
+          41.55,
+          "EKF3 IMU1 is using GPS"
+        ],
+        [
+          42.05,
+          "Arming motors"
+        ],
+        [
+          48.65,
+          "EKF3 IMU1 MAG0 in-flight yaw alignment complete"
+        ],
+        [
+          48.65,
+          "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+        ],
+        [
+          1260.65,
+          "SIM Hit ground at 0.499149 m/s"
+        ],
+        [
+          1262.75,
+          "Disarming motors"
+        ]
+      ],
+      "final_battery": [
+        1262.75,
+        14.322,
+        0.04,
+        35
+      ],
+      "max_drift_m": 0.14,
+      "passed": true,
+      "peak_m": 3.516,
+      "readback": {
+        "ARMING_SKIPCHK": 0.0,
+        "BATT_ARM_VOLT": 14.0,
+        "BATT_CAPACITY": 3000.0,
+        "BATT_CRT_MAH": 600.0,
+        "BATT_CRT_VOLT": 12.0,
+        "BATT_FS_CRT_ACT": 1.0,
+        "BATT_FS_LOW_ACT": 1.0,
+        "BATT_LOW_MAH": 750.0,
+        "BATT_LOW_VOLT": 12.800000190734863,
+        "COMPASS_ENABLE": 1.0,
+        "FLTMODE1": 5.0,
+        "FLTMODE2": 5.0,
+        "FLTMODE3": 0.0,
+        "FLTMODE4": 0.0,
+        "FLTMODE5": 9.0,
+        "FLTMODE6": 9.0,
+        "FRAME_CLASS": 1.0,
+        "FRAME_TYPE": 1.0,
+        "FS_THR_ENABLE": 3.0,
+        "GPS1_TYPE": 1.0,
+        "MOT_BAT_VOLT_MAX": 16.799999237060547,
+        "MOT_BAT_VOLT_MIN": 13.199999809265137,
+        "MOT_THST_HOVER": 0.3262999951839447,
+        "RC7_OPTION": 0.0,
+        "RC_OPTIONS": 8224.0,
+        "SERVO1_FUNCTION": 33.0,
+        "SERVO2_FUNCTION": 34.0,
+        "SERVO3_FUNCTION": 35.0,
+        "SERVO4_FUNCTION": 36.0,
+        "SIM_BATT_CAP_AH": 3.0,
+        "SIM_BATT_VOLTAGE": 16.5
+      },
+      "seconds_above_half_m": 1213.3,
+      "trace_file_sha256": "c604b8cd1922b1d461ffc29a53e3c8d6f018af6ee321bf378cd197d8a3ac2dc2"
+    },
+    "hold-wind": {
+      "disarmed": true,
+      "events": [
+        [
+          5.78,
+          "EKF3 IMU0 tilt alignment complete"
+        ],
+        [
+          5.78,
+          "EKF3 IMU1 tilt alignment complete"
+        ],
+        [
+          5.88,
+          "EKF3 IMU0 MAG0 initial yaw alignment complete"
+        ],
+        [
+          5.88,
+          "EKF3 IMU1 MAG0 initial yaw alignment complete"
+        ],
+        [
+          9.78,
+          "GPS 1: probing for u-blox at 230400 baud"
+        ],
+        [
+          9.78,
+          "GPS 1: detected u-blox"
+        ],
+        [
+          19.98,
+          "EKF3 IMU0 origin set"
+        ],
+        [
+          19.98,
+          "Field Elevation Set: 584m"
+        ],
+        [
+          20.18,
+          "EKF3 IMU1 origin set"
+        ],
+        [
+          28.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          29.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          30.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          30.38,
+          "PreArm: Need Position Estimate"
+        ],
+        [
+          31.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          32.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          33.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          34.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          35.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          36.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          37.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          38.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          39.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          40.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          41.08,
+          "Arm: Need Position Estimate"
+        ],
+        [
+          41.58,
+          "EKF3 IMU0 is using GPS"
+        ],
+        [
+          41.58,
+          "EKF3 IMU1 is using GPS"
+        ],
+        [
+          42.08,
+          "Arming motors"
+        ],
+        [
+          48.68,
+          "EKF3 IMU0 MAG0 in-flight yaw alignment complete"
+        ],
+        [
+          48.78,
+          "EKF3 IMU1 MAG0 in-flight yaw alignment complete"
+        ],
+        [
+          65.78,
+          "SIM Hit ground at 0.498362 m/s"
+        ],
+        [
+          67.88,
+          "Disarming motors"
+        ]
+      ],
+      "final_battery": [
+        67.88,
+        16.466,
+        0.06,
+        98
+      ],
+      "max_drift_m": 0.15,
+      "passed": true,
+      "peak_m": 3.591,
+      "readback": {
+        "ARMING_SKIPCHK": 0.0,
+        "BATT_ARM_VOLT": 14.0,
+        "BATT_CAPACITY": 3000.0,
+        "BATT_CRT_MAH": 600.0,
+        "BATT_CRT_VOLT": 12.0,
+        "BATT_FS_CRT_ACT": 1.0,
+        "BATT_FS_LOW_ACT": 1.0,
+        "BATT_LOW_MAH": 750.0,
+        "BATT_LOW_VOLT": 12.800000190734863,
+        "COMPASS_ENABLE": 1.0,
+        "FLTMODE1": 5.0,
+        "FLTMODE2": 5.0,
+        "FLTMODE3": 0.0,
+        "FLTMODE4": 0.0,
+        "FLTMODE5": 9.0,
+        "FLTMODE6": 9.0,
+        "FRAME_CLASS": 1.0,
+        "FRAME_TYPE": 1.0,
+        "FS_THR_ENABLE": 3.0,
+        "GPS1_TYPE": 1.0,
+        "MOT_BAT_VOLT_MAX": 16.799999237060547,
+        "MOT_BAT_VOLT_MIN": 13.199999809265137,
+        "MOT_THST_HOVER": 0.3262999951839447,
+        "RC7_OPTION": 0.0,
+        "RC_OPTIONS": 8224.0,
+        "SERVO1_FUNCTION": 33.0,
+        "SERVO2_FUNCTION": 34.0,
+        "SERVO3_FUNCTION": 35.0,
+        "SERVO4_FUNCTION": 36.0,
+        "SIM_BATT_CAP_AH": 3.0,
+        "SIM_BATT_VOLTAGE": 16.5,
+        "SIM_WIND_DIR": 90.0,
+        "SIM_WIND_SPD": 4.0
+      },
+      "seconds_above_half_m": 18.4,
+      "trace_file_sha256": "0fbcea9d6ac3ef3a30e352e0c8cc66c6dd0cf88c92cface88790b29284e6c4ab"
     },
     "land": {
       "disarmed": true,
