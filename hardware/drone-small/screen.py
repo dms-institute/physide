@@ -46,8 +46,16 @@ a = AerialSizingReport.model_validate(old["input_sizing"])
 req = a.requirement.model_validate(
     spec["requirement"] | {"frame_mass_kg": a.mass.frame_kg}
 )
-generic = evaluate_aerial_selection(req, a.selection, assumptions=a.assumptions)
-# Preserve measured-vs-estimated status. Generic sizing counts four separate ESCs.
+generic = evaluate_aerial_selection(
+    req,
+    a.selection,
+    assumptions=a.assumptions.model_copy(
+        update={"avionics_mass_kg": a.mass.avionics_and_wiring_kg}
+    ),
+)
+if abs(generic.mass.takeoff_mass_kg - a.mass.takeoff_mass_kg) > 1e-7:
+    raise ValueError("Use Franklin with integrated board accounting")
+# Preserve measured-vs-estimated status. Match the recorded avionics allowance.
 # Use the published integrated assembly mass and peak envelope for dynamics only.
 context = {
     "source": sha(fp),
