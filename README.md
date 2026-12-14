@@ -2,8 +2,10 @@
 
 This repository contains the public PhysIDE website, its browser-based Drones
 configurator, the Hardware Repository catalog, and the published robot roadmap designs,
-including Small Drone v0.1. The other roadmap packages are concept drafts. [Franklin Studio](https://github.com/dmsinstitute/franklin) is the
+including Drone Small v0.1. The other roadmap packages are concept drafts. [Franklin Studio](https://github.com/dmsinstitute/franklin) is the
 separate local editor and verification system.
+
+[Drone Small build guide](public/static/designs/drone-small-build.md) · [Simulation and verification](hardware/drone-small/README.md)
 
 ## Run a local copy
 
@@ -40,7 +42,7 @@ after changing the catalog.
 
 ## Hardware release
 
-[Small Drone v0.1](hardware/small-drone-v0.1/) includes a Franklin assembly,
+[Drone Small v0.1](hardware/small-drone-v0.1/) includes a Franklin assembly,
 editable STEP, DXF, STL, harness, and manufacturing files. The site serves the
 original, SHA-256-addressed Franklin Device Package. The manifest records
 `physical_validation: false`. CAD and software estimates describe a prototype
