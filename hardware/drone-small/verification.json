@@ -1,0 +1,457 @@
+{
+  "cad_hash_checks": {
+    "dxf": 2,
+    "print": 20,
+    "step": 14
+  },
+  "firmware_sha256": "8e86b2bf2499067d51609209cf19c5d3cdac9bca3991443db2d4eadec14b2eb1",
+  "hashes": {
+    "controller.patch": "c05707a2eeca7d6f008bdb8e7622e982d9cef131ad6a193b8471260d89c22aaa",
+    "drone-small.design.json": "925d930faab698152856554c714e67125abc688b81e6f405480a7314244601fe",
+    "experiment.json": "97a4e6d8c7d9e26cd5d1378f69dd9b2caf9e0825847b38bbd10e5dc3fcb43ffd",
+    "model.json": "df2467cf36778c454e2a6a8db08e13c8e7917bf7c907fe12a1f190b5edd69d4c",
+    "report.json": "60e7233a7f771e6c8ab1bcf1f332b41d0203735e66ac546f26824f64b096c2c9",
+    "review.param": "5b9512d15222ec17915312c3e6959a856114ac963c4d18d9f243e907fe7f15bd",
+    "screen.py": "24b120c9714405612c4534fa4b430f422b1520f572ffbfed89cd103114b8dc09",
+    "sitl.py": "bfd0f2efdb2fbce99a5f3fa65d153b7a07ca0187ce849f952979ae95d8376de3",
+    "verify.py": "b6c8d4928f9302e950743c0ab05e9ffe7515f292ff6c739dfbe1b826ec548733"
+  },
+  "physical_validation": false,
+  "product": "Drone Small",
+  "purchase_ready": false,
+  "rotors": [
+    [
+      1,
+      0.056,
+      -0.088,
+      "CCW"
+    ],
+    [
+      2,
+      -0.068,
+      0.064,
+      "CCW"
+    ],
+    [
+      3,
+      0.056,
+      0.088,
+      "CW"
+    ],
+    [
+      4,
+      -0.068,
+      -0.064,
+      "CW"
+    ]
+  ],
+  "sitl": {
+    "endurance": {
+      "disarmed": true,
+      "events": [
+        [
+          5.66,
+          "EKF3 IMU0 tilt alignment complete"
+        ],
+        [
+          5.66,
+          "EKF3 IMU1 tilt alignment complete"
+        ],
+        [
+          28.06,
+          "Arming motors"
+        ],
+        [
+          1246.46,
+          "SIM Hit ground at 0.497543 m/s"
+        ],
+        [
+          1248.66,
+          "Disarming motors"
+        ]
+      ],
+      "final_battery": [
+        1248.16,
+        14.371,
+        0.58,
+        39
+      ],
+      "max_drift_m": 74.87,
+      "passed": true,
+      "peak_m": 3.4290000000000003,
+      "readback": {
+        "ARMING_SKIPCHK": 0.0,
+        "BATT_ARM_VOLT": 14.0,
+        "BATT_CAPACITY": 3000.0,
+        "BATT_CRT_MAH": 600.0,
+        "BATT_CRT_VOLT": 12.0,
+        "BATT_FS_CRT_ACT": 1.0,
+        "BATT_FS_LOW_ACT": 1.0,
+        "BATT_LOW_MAH": 750.0,
+        "BATT_LOW_VOLT": 12.800000190734863,
+        "COMPASS_ENABLE": 0.0,
+        "FLTMODE1": 2.0,
+        "FLTMODE2": 2.0,
+        "FLTMODE3": 0.0,
+        "FLTMODE4": 0.0,
+        "FLTMODE5": 9.0,
+        "FLTMODE6": 9.0,
+        "FRAME_CLASS": 1.0,
+        "FRAME_TYPE": 1.0,
+        "FS_THR_ENABLE": 3.0,
+        "GPS1_TYPE": 0.0,
+        "MOT_BAT_VOLT_MAX": 16.799999237060547,
+        "MOT_BAT_VOLT_MIN": 13.199999809265137,
+        "MOT_THST_HOVER": 0.3262999951839447,
+        "RC7_OPTION": 0.0,
+        "RC_OPTIONS": 8224.0,
+        "SERVO1_FUNCTION": 33.0,
+        "SERVO2_FUNCTION": 34.0,
+        "SERVO3_FUNCTION": 35.0,
+        "SERVO4_FUNCTION": 36.0,
+        "SIM_BATT_CAP_AH": 3.0,
+        "SIM_BATT_VOLTAGE": 16.5
+      },
+      "seconds_above_half_m": 1213.1,
+      "trace_file_sha256": "4052439ac5c8cb0735734489c48b077d6ece1c06084e9256d232c10a89a10a54"
+    },
+    "land": {
+      "disarmed": true,
+      "events": [
+        [
+          0,
+          "EKF3 IMU0 initialised"
+        ],
+        [
+          0,
+          "EKF3 IMU1 initialised"
+        ],
+        [
+          0,
+          "AHRS: EKF3 active"
+        ],
+        [
+          5.65,
+          "EKF3 IMU0 tilt alignment complete"
+        ],
+        [
+          5.65,
+          "EKF3 IMU1 tilt alignment complete"
+        ],
+        [
+          28.05,
+          "Arming motors"
+        ],
+        [
+          51.85,
+          "SIM Hit ground at 0.497746 m/s"
+        ],
+        [
+          53.85,
+          "Disarming motors"
+        ]
+      ],
+      "final_battery": [
+        53.45,
+        16.441,
+        0.46,
+        99
+      ],
+      "max_drift_m": 4.12,
+      "passed": true,
+      "peak_m": 3.561,
+      "readback": {
+        "ARMING_SKIPCHK": 0.0,
+        "BATT_ARM_VOLT": 14.0,
+        "BATT_CAPACITY": 3000.0,
+        "BATT_CRT_MAH": 600.0,
+        "BATT_CRT_VOLT": 12.0,
+        "BATT_FS_CRT_ACT": 1.0,
+        "BATT_FS_LOW_ACT": 1.0,
+        "BATT_LOW_MAH": 750.0,
+        "BATT_LOW_VOLT": 12.800000190734863,
+        "COMPASS_ENABLE": 0.0,
+        "FLTMODE1": 2.0,
+        "FLTMODE2": 2.0,
+        "FLTMODE3": 0.0,
+        "FLTMODE4": 0.0,
+        "FLTMODE5": 9.0,
+        "FLTMODE6": 9.0,
+        "FRAME_CLASS": 1.0,
+        "FRAME_TYPE": 1.0,
+        "FS_THR_ENABLE": 3.0,
+        "GPS1_TYPE": 0.0,
+        "MOT_BAT_VOLT_MAX": 16.799999237060547,
+        "MOT_BAT_VOLT_MIN": 13.199999809265137,
+        "MOT_THST_HOVER": 0.3262999951839447,
+        "RC7_OPTION": 0.0,
+        "RC_OPTIONS": 8224.0,
+        "SERVO1_FUNCTION": 33.0,
+        "SERVO2_FUNCTION": 34.0,
+        "SERVO3_FUNCTION": 35.0,
+        "SERVO4_FUNCTION": 36.0,
+        "SIM_BATT_CAP_AH": 3.0,
+        "SIM_BATT_VOLTAGE": 16.5
+      },
+      "seconds_above_half_m": 18.4,
+      "trace_file_sha256": "1eb1fae8c115c6822d8380ecf1eaa78538ff829c1909f85917a1cf5378c87a0f"
+    },
+    "low": {
+      "disarmed": true,
+      "events": [
+        [
+          0,
+          "EKF3 IMU0 initialised"
+        ],
+        [
+          0,
+          "EKF3 IMU1 initialised"
+        ],
+        [
+          0,
+          "AHRS: EKF3 active"
+        ],
+        [
+          5.65,
+          "EKF3 IMU0 tilt alignment complete"
+        ],
+        [
+          5.65,
+          "EKF3 IMU1 tilt alignment complete"
+        ],
+        [
+          28.05,
+          "Arming motors"
+        ],
+        [
+          54.25,
+          "Battery 1 is low 12.01V used 38 mAh"
+        ],
+        [
+          54.25,
+          "Battery Failsafe"
+        ],
+        [
+          65.65,
+          "SIM Hit ground at 0.498427 m/s"
+        ],
+        [
+          67.95,
+          "Disarming motors"
+        ]
+      ],
+      "final_battery": [
+        68.35,
+        12.28,
+        0.0,
+        98
+      ],
+      "max_drift_m": 8.1,
+      "passed": true,
+      "peak_m": 3.523,
+      "readback": {
+        "ARMING_SKIPCHK": 0.0,
+        "BATT_ARM_VOLT": 14.0,
+        "BATT_CAPACITY": 3000.0,
+        "BATT_CRT_MAH": 600.0,
+        "BATT_CRT_VOLT": 12.0,
+        "BATT_FS_CRT_ACT": 1.0,
+        "BATT_FS_LOW_ACT": 1.0,
+        "BATT_LOW_MAH": 750.0,
+        "BATT_LOW_VOLT": 12.800000190734863,
+        "COMPASS_ENABLE": 0.0,
+        "FLTMODE1": 2.0,
+        "FLTMODE2": 2.0,
+        "FLTMODE3": 0.0,
+        "FLTMODE4": 0.0,
+        "FLTMODE5": 9.0,
+        "FLTMODE6": 9.0,
+        "FRAME_CLASS": 1.0,
+        "FRAME_TYPE": 1.0,
+        "FS_THR_ENABLE": 3.0,
+        "GPS1_TYPE": 0.0,
+        "MOT_BAT_VOLT_MAX": 16.799999237060547,
+        "MOT_BAT_VOLT_MIN": 13.199999809265137,
+        "MOT_THST_HOVER": 0.3262999951839447,
+        "RC7_OPTION": 0.0,
+        "RC_OPTIONS": 8224.0,
+        "SERVO1_FUNCTION": 33.0,
+        "SERVO2_FUNCTION": 34.0,
+        "SERVO3_FUNCTION": 35.0,
+        "SERVO4_FUNCTION": 36.0,
+        "SIM_BATT_CAP_AH": 3.0,
+        "SIM_BATT_VOLTAGE": 16.5
+      },
+      "seconds_above_half_m": 32.3,
+      "trace_file_sha256": "00e498dae1c3495aa0ec7541b71b245bbb135c52ad552f62e1bfe208b4e5b04e"
+    },
+    "radio": {
+      "disarmed": true,
+      "events": [
+        [
+          4.25,
+          "EKF3 IMU0 initialised"
+        ],
+        [
+          4.25,
+          "EKF3 IMU1 initialised"
+        ],
+        [
+          4.25,
+          "AHRS: EKF3 active"
+        ],
+        [
+          5.65,
+          "EKF3 IMU0 tilt alignment complete"
+        ],
+        [
+          5.65,
+          "EKF3 IMU1 tilt alignment complete"
+        ],
+        [
+          28.05,
+          "Arming motors"
+        ],
+        [
+          45.05,
+          "Radio Failsafe"
+        ],
+        [
+          56.55,
+          "SIM Hit ground at 0.499173 m/s"
+        ],
+        [
+          58.65,
+          "Disarming motors"
+        ]
+      ],
+      "final_battery": [
+        58.45,
+        16.445,
+        0.28,
+        98
+      ],
+      "max_drift_m": 4.72,
+      "passed": true,
+      "peak_m": 3.588,
+      "readback": {
+        "ARMING_SKIPCHK": 0.0,
+        "BATT_ARM_VOLT": 14.0,
+        "BATT_CAPACITY": 3000.0,
+        "BATT_CRT_MAH": 600.0,
+        "BATT_CRT_VOLT": 12.0,
+        "BATT_FS_CRT_ACT": 1.0,
+        "BATT_FS_LOW_ACT": 1.0,
+        "BATT_LOW_MAH": 750.0,
+        "BATT_LOW_VOLT": 12.800000190734863,
+        "COMPASS_ENABLE": 0.0,
+        "FLTMODE1": 2.0,
+        "FLTMODE2": 2.0,
+        "FLTMODE3": 0.0,
+        "FLTMODE4": 0.0,
+        "FLTMODE5": 9.0,
+        "FLTMODE6": 9.0,
+        "FRAME_CLASS": 1.0,
+        "FRAME_TYPE": 1.0,
+        "FS_THR_ENABLE": 3.0,
+        "GPS1_TYPE": 0.0,
+        "MOT_BAT_VOLT_MAX": 16.799999237060547,
+        "MOT_BAT_VOLT_MIN": 13.199999809265137,
+        "MOT_THST_HOVER": 0.3262999951839447,
+        "RC7_OPTION": 0.0,
+        "RC_OPTIONS": 8224.0,
+        "SERVO1_FUNCTION": 33.0,
+        "SERVO2_FUNCTION": 34.0,
+        "SERVO3_FUNCTION": 35.0,
+        "SERVO4_FUNCTION": 36.0,
+        "SIM_BATT_CAP_AH": 3.0,
+        "SIM_BATT_VOLTAGE": 16.5
+      },
+      "seconds_above_half_m": 23.2,
+      "trace_file_sha256": "9e785617b1541d9b7611d17101ed8a1f5091172e760bd2eee517974c288f97e6"
+    },
+    "wind": {
+      "disarmed": true,
+      "events": [
+        [
+          0,
+          "EKF3 IMU0 initialised"
+        ],
+        [
+          0,
+          "EKF3 IMU1 initialised"
+        ],
+        [
+          0,
+          "AHRS: EKF3 active"
+        ],
+        [
+          5.64,
+          "EKF3 IMU0 tilt alignment complete"
+        ],
+        [
+          5.64,
+          "EKF3 IMU1 tilt alignment complete"
+        ],
+        [
+          28.04,
+          "Arming motors"
+        ],
+        [
+          51.74,
+          "SIM Hit ground at 0.496284 m/s"
+        ],
+        [
+          53.84,
+          "Disarming motors"
+        ]
+      ],
+      "final_battery": [
+        53.84,
+        16.465,
+        0.09,
+        99
+      ],
+      "max_drift_m": 15.85,
+      "passed": true,
+      "peak_m": 3.541,
+      "readback": {
+        "ARMING_SKIPCHK": 0.0,
+        "BATT_ARM_VOLT": 14.0,
+        "BATT_CAPACITY": 3000.0,
+        "BATT_CRT_MAH": 600.0,
+        "BATT_CRT_VOLT": 12.0,
+        "BATT_FS_CRT_ACT": 1.0,
+        "BATT_FS_LOW_ACT": 1.0,
+        "BATT_LOW_MAH": 750.0,
+        "BATT_LOW_VOLT": 12.800000190734863,
+        "COMPASS_ENABLE": 0.0,
+        "FLTMODE1": 2.0,
+        "FLTMODE2": 2.0,
+        "FLTMODE3": 0.0,
+        "FLTMODE4": 0.0,
+        "FLTMODE5": 9.0,
+        "FLTMODE6": 9.0,
+        "FRAME_CLASS": 1.0,
+        "FRAME_TYPE": 1.0,
+        "FS_THR_ENABLE": 3.0,
+        "GPS1_TYPE": 0.0,
+        "MOT_BAT_VOLT_MAX": 16.799999237060547,
+        "MOT_BAT_VOLT_MIN": 13.199999809265137,
+        "MOT_THST_HOVER": 0.3262999951839447,
+        "RC7_OPTION": 0.0,
+        "RC_OPTIONS": 8224.0,
+        "SERVO1_FUNCTION": 33.0,
+        "SERVO2_FUNCTION": 34.0,
+        "SERVO3_FUNCTION": 35.0,
+        "SERVO4_FUNCTION": 36.0,
+        "SIM_BATT_CAP_AH": 3.0,
+        "SIM_BATT_VOLTAGE": 16.5,
+        "SIM_WIND_DIR": 90.0,
+        "SIM_WIND_SPD": 4.0
+      },
+      "seconds_above_half_m": 18.4,
+      "trace_file_sha256": "8536264b91a70b6f2e822c60f64f82aee6443a97d5a61a70f28fd78f7ecaadd8"
+    }
+  }
+}
