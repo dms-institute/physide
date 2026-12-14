@@ -1,0 +1,38 @@
+{
+  "samples": 91,
+  "clearance_mm": 18.880755163876827,
+  "gps_contact_mm2": 484.0,
+  "base_mm2": 484,
+  "battery": [
+    {
+      "mm": [
+        67,
+        38,
+        38
+      ],
+      "gap_mm": 1.8080932442272926,
+      "overlap_mm3": 0.0
+    },
+    {
+      "mm": [
+        69,
+        40,
+        40
+      ],
+      "gap_mm": 0.03677041790978267,
+      "overlap_mm3": 0.0
+    },
+    {
+      "mm": [
+        71,
+        42,
+        42
+      ],
+      "gap_mm": 0.0,
+      "overlap_mm3": 321.23135381711006
+    }
+  ],
+  "solid_petg_g": 8.763571060837297,
+  "physical_validation": false,
+  "open_deck_contact_mm2": 484.0
+}
