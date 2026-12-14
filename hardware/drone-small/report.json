@@ -1,0 +1,477 @@
+{
+  "derived_sha256": "e788cb62766360c8b6a74e7c364aed245cefa11b71d6f5aee75d66e9fc03f9a1",
+  "franklin_120s": [
+    {
+      "failed": [],
+      "gust": 0,
+      "metrics": {
+        "actuator_saturation_fraction": 0.0,
+        "energy_used_wh": 2.699210943266605,
+        "final_altitude_error_m": 4.440892098500626e-15,
+        "final_horizontal_error_m": 6.556766535487035e-10,
+        "final_position_m": [
+          5.139291949123398e-10,
+          4.0717153218954387e-10,
+          0.9999999999999956
+        ],
+        "final_velocity_m_s": [
+          -8.970659467651887e-11,
+          4.332697057394056e-10,
+          3.908333978727869e-15
+        ],
+        "ground_contacts_after_takeoff": 0,
+        "maximum_electrical_power_w": 85.5544879367953,
+        "maximum_rotor_thrust_n": 1.0733199552907173,
+        "maximum_speed_m_s": 0.4678506921011401,
+        "maximum_tilt_deg": 5.475167505161965e-09,
+        "mean_electrical_power_w": 80.97632829799815,
+        "simulated_steps": 12000,
+        "steady_position_rmse_m": 1.4590136471559624e-10
+      },
+      "passed": true,
+      "seed": 42,
+      "trace_sha256": "6f1479884b0b4df85ace8571061b60406d59c6b033f5a08f5faebfc297c99a63",
+      "wind": 0
+    },
+    {
+      "failed": [
+        "final_horizontal_error",
+        "steady_position_rmse"
+      ],
+      "gust": 0.4,
+      "metrics": {
+        "actuator_saturation_fraction": 0.0,
+        "energy_used_wh": 2.7666087298002187,
+        "final_altitude_error_m": 0.11898250857982329,
+        "final_horizontal_error_m": 8.03402172222401,
+        "final_position_m": [
+          8.011692616532759,
+          -0.5985703395271966,
+          1.1189825085798233
+        ],
+        "final_velocity_m_s": [
+          -1.867874988937664,
+          -0.6703930101013726,
+          -0.05768322280677515
+        ],
+        "ground_contacts_after_takeoff": 0,
+        "maximum_electrical_power_w": 91.80683417619252,
+        "maximum_rotor_thrust_n": 1.1894658668204698,
+        "maximum_speed_m_s": 5.249808661073314,
+        "maximum_tilt_deg": 19.788042580536132,
+        "mean_electrical_power_w": 82.99826189400656,
+        "simulated_steps": 12000,
+        "steady_position_rmse_m": 4.521413814664139
+      },
+      "passed": false,
+      "seed": 17,
+      "trace_sha256": "567c3888e7b1a1bb3c3fb5a03a38057b92264b183c09f0a219daaa718f97d221",
+      "wind": 2
+    },
+    {
+      "failed": [
+        "steady_position_rmse"
+      ],
+      "gust": 0.4,
+      "metrics": {
+        "actuator_saturation_fraction": 0.0,
+        "energy_used_wh": 2.755607915367068,
+        "final_altitude_error_m": 0.10590118694612238,
+        "final_horizontal_error_m": 0.4802712749034973,
+        "final_position_m": [
+          0.42423504671354223,
+          -0.22513356621656697,
+          1.1059011869461224
+        ],
+        "final_velocity_m_s": [
+          0.5518734041269676,
+          5.4584978521313365,
+          0.16889324825618626
+        ],
+        "ground_contacts_after_takeoff": 0,
+        "maximum_electrical_power_w": 93.08690174067871,
+        "maximum_rotor_thrust_n": 1.1870318125730455,
+        "maximum_speed_m_s": 5.549597068611653,
+        "maximum_tilt_deg": 20.137712910875123,
+        "mean_electrical_power_w": 82.66823746101204,
+        "simulated_steps": 12000,
+        "steady_position_rmse_m": 4.264761105544511
+      },
+      "passed": false,
+      "seed": 42,
+      "trace_sha256": "bfc1fce54f42ecd2cfbd116e3c8a3ec3e77e3c1c8d42b4652b826234c9d464cf",
+      "wind": 2
+    },
+    {
+      "failed": [
+        "final_horizontal_error",
+        "steady_position_rmse"
+      ],
+      "gust": 0.4,
+      "metrics": {
+        "actuator_saturation_fraction": 0.0,
+        "energy_used_wh": 2.7609063270406646,
+        "final_altitude_error_m": 0.21471701544695598,
+        "final_horizontal_error_m": 5.336071196811575,
+        "final_position_m": [
+          -4.299088047491542,
+          -3.1609330548680523,
+          1.214717015446956
+        ],
+        "final_velocity_m_s": [
+          -3.0869386078161813,
+          -1.158321715085602,
+          -0.004075183395099075
+        ],
+        "ground_contacts_after_takeoff": 0,
+        "maximum_electrical_power_w": 91.82759098439448,
+        "maximum_rotor_thrust_n": 1.1856750282540667,
+        "maximum_speed_m_s": 5.397115801720782,
+        "maximum_tilt_deg": 19.917332368816606,
+        "mean_electrical_power_w": 82.82718981121994,
+        "simulated_steps": 12000,
+        "steady_position_rmse_m": 4.220977424571449
+      },
+      "passed": false,
+      "seed": 83,
+      "trace_sha256": "7da61e718494959eeec55d70883538a6c4d45ddbfbaee4b1a710edb835f037a7",
+      "wind": 2
+    },
+    {
+      "failed": [
+        "final_horizontal_error",
+        "steady_position_rmse"
+      ],
+      "gust": 0.8,
+      "metrics": {
+        "actuator_saturation_fraction": 0.0,
+        "energy_used_wh": 2.7753747714061374,
+        "final_altitude_error_m": 0.21788919264847428,
+        "final_horizontal_error_m": 5.94995418861554,
+        "final_position_m": [
+          -0.3977691559733024,
+          -5.936643373589145,
+          1.2178891926484743
+        ],
+        "final_velocity_m_s": [
+          -0.4680212963364878,
+          -2.865530594782655,
+          -0.016804262925342768
+        ],
+        "ground_contacts_after_takeoff": 0,
+        "maximum_electrical_power_w": 93.3622720316046,
+        "maximum_rotor_thrust_n": 1.1927855563198084,
+        "maximum_speed_m_s": 5.448873332558566,
+        "maximum_tilt_deg": 20.177740651135178,
+        "mean_electrical_power_w": 83.26124314218413,
+        "simulated_steps": 12000,
+        "steady_position_rmse_m": 4.760059830243575
+      },
+      "passed": false,
+      "seed": 17,
+      "trace_sha256": "2ca955ce9bf6f22a090787c1d89264eac920ac33f7eea0e949f21518662bacda",
+      "wind": 4
+    },
+    {
+      "failed": [
+        "steady_position_rmse"
+      ],
+      "gust": 0.8,
+      "metrics": {
+        "actuator_saturation_fraction": 0.0,
+        "energy_used_wh": 2.763807371380395,
+        "final_altitude_error_m": 0.09903162840117297,
+        "final_horizontal_error_m": 0.20159600878275083,
+        "final_position_m": [
+          -0.06402219249766558,
+          0.19115990590321708,
+          1.099031628401173
+        ],
+        "final_velocity_m_s": [
+          1.6053584441910915,
+          -4.977197904301157,
+          0.17107525556292913
+        ],
+        "ground_contacts_after_takeoff": 0,
+        "maximum_electrical_power_w": 93.10404167508919,
+        "maximum_rotor_thrust_n": 1.1959944682639039,
+        "maximum_speed_m_s": 5.232489030660398,
+        "maximum_tilt_deg": 19.726810096132084,
+        "mean_electrical_power_w": 82.91422114141184,
+        "simulated_steps": 12000,
+        "steady_position_rmse_m": 3.9010788131755882
+      },
+      "passed": false,
+      "seed": 42,
+      "trace_sha256": "f72d2bd02cb2b98649dbdc480789170e86540310b9834bdbdc1ebd5cdbfc69d9",
+      "wind": 4
+    },
+    {
+      "failed": [
+        "final_horizontal_error",
+        "steady_position_rmse"
+      ],
+      "gust": 0.8,
+      "metrics": {
+        "actuator_saturation_fraction": 0.0,
+        "energy_used_wh": 2.7581435315931184,
+        "final_altitude_error_m": 0.07848945462900536,
+        "final_horizontal_error_m": 1.2350974480892853,
+        "final_position_m": [
+          1.1117329211226756,
+          0.5380665557054327,
+          1.0784894546290054
+        ],
+        "final_velocity_m_s": [
+          -2.4866205266211963,
+          -4.149244543973491,
+          0.1481030859849981
+        ],
+        "ground_contacts_after_takeoff": 0,
+        "maximum_electrical_power_w": 92.75073121362537,
+        "maximum_rotor_thrust_n": 1.1928525316103784,
+        "maximum_speed_m_s": 4.841855897677557,
+        "maximum_tilt_deg": 19.72743470779271,
+        "mean_electrical_power_w": 82.74430594779355,
+        "simulated_steps": 12000,
+        "steady_position_rmse_m": 3.161112997012434
+      },
+      "passed": false,
+      "seed": 83,
+      "trace_sha256": "e2557842e6415c92212536fa66e6551228634e8ad8eb6a18e90c2f2cec8f9484",
+      "wind": 4
+    }
+  ],
+  "generic_sizing": {
+    "mass_kg": 0.4508231404191525,
+    "passed": false,
+    "unresolved": [
+      "battery_published_parameters_complete",
+      "battery_motor_series_compatible",
+      "battery_esc_series_compatible",
+      "maximum_thrust_model_available",
+      "thrust_to_weight_margin",
+      "wind_thrust_capacity",
+      "esc_continuous_current",
+      "esc_motor_peak_current",
+      "motor_peak_current_not_exceeded",
+      "battery_discharge_current",
+      "motor_propeller_pairing",
+      "motor_continuous_current",
+      "flight_controller_and_sensors"
+    ]
+  },
+  "inputs": {
+    "mass": 0.421569041162351,
+    "req": {
+      "attitude_actuation": "none",
+      "battery_part_number": "Flywoo Explorer 4S1P Molicel P30B 3000mAh",
+      "dynamic_pressure_ref_pa": null,
+      "endurance_s": 1200.0,
+      "esc_part_number": "JHEMCU GHF405AIO 40A",
+      "frame_mass_kg": 0.04792314041915244,
+      "max_rotor_span_m": 0.35,
+      "max_tilt_torque_nm": null,
+      "max_wind_speed_m_s": 4.0,
+      "max_yaw_torque_nm": null,
+      "minimum_thrust_to_weight": 2.5,
+      "motor_part_number": "DarwinFPV 1504 2300KV",
+      "payload_kg": 0.01,
+      "propeller_part_number": "Gemfan Hurricane 4023-3",
+      "rotor_count": 4,
+      "target_altitude_m": 1.0,
+      "vane_area_m2": null,
+      "vane_arm_m": null,
+      "vane_max_deflection_rad": null
+    },
+    "source": "faf6e5cfa5372d6e1248c29f7ea5e2cd23553317231db35b82cc770ff8f2bc7d"
+  },
+  "limits": [
+    "Generic inventory checks remain open. Dynamics conditional on legacy integrated mass and thrust.",
+    "Franklin uses position control and idealized geometry. No GPS on aircraft.",
+    "Hypothetical packs are sensitivities only. No voltage sag or pack fit qualification."
+  ],
+  "order_ready": false,
+  "physical_validation": false,
+  "product": "Drone Small",
+  "simulator_sha256": "1dfadc80cb8eb0a5b3ed758f06417cf130e892395cb82fdc9c1a3c048038e00d",
+  "source_sha256": "4ddc68cb11d022886dbb3a9d71584e3b816628c753ab1c062cd269aa911d424a",
+  "steady_power_sensitivity": [
+    {
+      "Wh": 43.2,
+      "derate": 0.9,
+      "hypothetical": false,
+      "load": 1,
+      "mass_g": 421.57,
+      "meets_time_estimate": true,
+      "minutes": 22.84,
+      "pack_g": 196.5,
+      "thrust_weight_at_16V": 3.06
+    },
+    {
+      "Wh": 43.2,
+      "derate": 0.9,
+      "hypothetical": false,
+      "load": 1.1,
+      "mass_g": 421.57,
+      "meets_time_estimate": true,
+      "minutes": 20.76,
+      "pack_g": 196.5,
+      "thrust_weight_at_16V": 3.06
+    },
+    {
+      "Wh": 43.2,
+      "derate": 0.8,
+      "hypothetical": false,
+      "load": 1.1,
+      "mass_g": 421.57,
+      "meets_time_estimate": false,
+      "minutes": 18.45,
+      "pack_g": 196.5,
+      "thrust_weight_at_16V": 3.06
+    },
+    {
+      "Wh": 43.2,
+      "derate": 0.8,
+      "hypothetical": false,
+      "load": 1.2,
+      "mass_g": 421.57,
+      "meets_time_estimate": false,
+      "minutes": 16.91,
+      "pack_g": 196.5,
+      "thrust_weight_at_16V": 3.06
+    },
+    {
+      "Wh": 50.4,
+      "derate": 0.9,
+      "hypothetical": true,
+      "load": 1,
+      "mass_g": 455.07,
+      "meets_time_estimate": true,
+      "minutes": 23.86,
+      "pack_g": 230,
+      "thrust_weight_at_16V": 2.84
+    },
+    {
+      "Wh": 50.4,
+      "derate": 0.9,
+      "hypothetical": true,
+      "load": 1.1,
+      "mass_g": 455.07,
+      "meets_time_estimate": true,
+      "minutes": 21.7,
+      "pack_g": 230,
+      "thrust_weight_at_16V": 2.84
+    },
+    {
+      "Wh": 50.4,
+      "derate": 0.8,
+      "hypothetical": true,
+      "load": 1.1,
+      "mass_g": 455.07,
+      "meets_time_estimate": false,
+      "minutes": 19.28,
+      "pack_g": 230,
+      "thrust_weight_at_16V": 2.84
+    },
+    {
+      "Wh": 50.4,
+      "derate": 0.8,
+      "hypothetical": true,
+      "load": 1.2,
+      "mass_g": 455.07,
+      "meets_time_estimate": false,
+      "minutes": 17.68,
+      "pack_g": 230,
+      "thrust_weight_at_16V": 2.84
+    },
+    {
+      "Wh": 57.6,
+      "derate": 0.9,
+      "hypothetical": true,
+      "load": 1,
+      "mass_g": 495.07,
+      "meets_time_estimate": true,
+      "minutes": 24.15,
+      "pack_g": 270,
+      "thrust_weight_at_16V": 2.61
+    },
+    {
+      "Wh": 57.6,
+      "derate": 0.9,
+      "hypothetical": true,
+      "load": 1.1,
+      "mass_g": 495.07,
+      "meets_time_estimate": true,
+      "minutes": 21.95,
+      "pack_g": 270,
+      "thrust_weight_at_16V": 2.61
+    },
+    {
+      "Wh": 57.6,
+      "derate": 0.8,
+      "hypothetical": true,
+      "load": 1.1,
+      "mass_g": 495.07,
+      "meets_time_estimate": false,
+      "minutes": 19.51,
+      "pack_g": 270,
+      "thrust_weight_at_16V": 2.61
+    },
+    {
+      "Wh": 57.6,
+      "derate": 0.8,
+      "hypothetical": true,
+      "load": 1.2,
+      "mass_g": 495.07,
+      "meets_time_estimate": false,
+      "minutes": 17.89,
+      "pack_g": 270,
+      "thrust_weight_at_16V": 2.61
+    },
+    {
+      "Wh": 64.8,
+      "derate": 0.9,
+      "hypothetical": true,
+      "load": 1,
+      "mass_g": 525.07,
+      "meets_time_estimate": true,
+      "minutes": 24.94,
+      "pack_g": 300,
+      "thrust_weight_at_16V": 2.46
+    },
+    {
+      "Wh": 64.8,
+      "derate": 0.9,
+      "hypothetical": true,
+      "load": 1.1,
+      "mass_g": 525.07,
+      "meets_time_estimate": true,
+      "minutes": 22.67,
+      "pack_g": 300,
+      "thrust_weight_at_16V": 2.46
+    },
+    {
+      "Wh": 64.8,
+      "derate": 0.8,
+      "hypothetical": true,
+      "load": 1.1,
+      "mass_g": 525.07,
+      "meets_time_estimate": true,
+      "minutes": 20.15,
+      "pack_g": 300,
+      "thrust_weight_at_16V": 2.46
+    },
+    {
+      "Wh": 64.8,
+      "derate": 0.8,
+      "hypothetical": true,
+      "load": 1.2,
+      "mass_g": 525.07,
+      "meets_time_estimate": false,
+      "minutes": 18.48,
+      "pack_g": 300,
+      "thrust_weight_at_16V": 2.46
+    }
+  ]
+}
