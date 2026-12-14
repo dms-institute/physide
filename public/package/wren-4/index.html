@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Small Drone v0.1 &mdash; PhysIDE Hardware Repository</title>
+<title>Drone Small v0.1 &mdash; PhysIDE Hardware Repository</title>
 <style>
 :root {
   --bg: #0d1218;
@@ -124,16 +124,16 @@ td {
 <main class="pkg-main site-main">
   <div class="section-head package-head">
     <p class="breadcrumb"><a href="/designs/">Hardware Repository</a></p>
-    <h1>Small Drone v0.1</h1>
-    <p class="lede">Budget camera quadcopter. Verified in CAD. It has yet to be built or flown.</p>
+    <h1>Drone Small v0.1</h1>
+    <p class="lede">20-minute camera flight target. Prototype under review. Hold ordering. The archived package has superseded motor directions.</p>
     <div class="actions">
       <a class="button button-primary" href="/setup/">Open design in Studio <span aria-hidden="true">↗</span></a>
-      <a class="button" href="/static/designs/fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6.fdev.zip" download>Download .fdev.zip</a>
+      <a class="button" href="/static/designs/fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6.fdev.zip" download>Archive v0.1 · .fdev.zip</a>
       <a href="#assembly-guide">Assembly guide</a>
     </div>
   </div>
   <figure class="hwr-product-shot">
-    <img src="/static/designs/wren-4-studio-v01.webp" width="1200" height="750" alt="Wren-4 quadcopter with four propellers and a camera mount">
+    <img src="/static/designs/wren-4-studio-v01.webp" width="1200" height="750" alt="Drone Small quadcopter with four propellers and a camera mount">
     <figcaption>Studio render of the CAD assembly. Physical testing is pending.</figcaption>
   </figure>
   <section class="card package-overview">
@@ -155,7 +155,7 @@ td {
         <div><dt>Parts estimate</dt><dd>$166.91 USD <span class="package-note">before shipping, tax, and ground equipment</span></dd></div>
         <div><dt>Author</dt><dd>david@dmsinstitute.org</dd></div>
         <div><dt>License</dt><dd>Apache-2.0 for hardware, software, and documentation</dd></div>
-        <div><dt>Package</dt><dd><code>wren-4</code> (v0.1.0) · 59 files · 2,946,756 bytes</dd></div>
+        <div><dt>Package</dt><dd>Drone Small (v0.1.0) · 59 files · 2,946,756 bytes</dd></div>
         <div><dt>Download SHA-256</dt><dd><code class="checksum">fd6a51d330d8732c427e0b237209441d11fe3c6affbb40ee1cba30ce4b8660d6</code></dd></div>
         <div><dt>Package SHA-256</dt><dd><code class="checksum">4c74bf6b057fe8225e02d7f7a97bdc36e5cb28f5ee51a800a8cc243d9b07d1d6</code></dd></div>
         <div><dt>Parent package</dt><dd>Original release</dd></div>
@@ -163,7 +163,158 @@ td {
     </div>
   </section>
 
-  <section class="card" id="assembly-guide"><h2>Assembly guide</h2><p class="muted">Generated from the CAD assembly. Follow the recorded work sequence and confirm fit and bring-up on the physical build.</p><p><a href="/static/designs/wren-4-assembly-guide.md" download>Download assembly guide (.md)</a></p><details open><summary>Show work instructions and bring-up checks</summary><div class='doc'><p class='lede'>Traveler and bring-up tests are process artifacts from the verified mate/build sequence. Sensor checks stay unevaluated while calibration is missing.</p><h2 id='work-instructions'>Work instructions</h2><h3 id='step-1-install-16-20-22-24-awg-silicone-wire-jst-sh-sh1-0-harness-kit-12-g-and-1-more'>Step 1. Install 16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g) and 1 more</h3><ul class='doc-list'><li>Fit <b>16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Harness Kit (12 g)</b></li><li>Fit <b>Wren-4 2.5 mm T300 3K CF Deadcat Unibody Frame</b></li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of unibody_frame</li><li>Inspect: Confirm fit of wiring_harness</li></ul><h3 id='step-2-install-darwinfpv-1504-2300kv-brushless-motor-and-3-more'>Step 2. Install DarwinFPV 1504 2300KV Brushless Motor and 3 more</h3><ul class='doc-list'><li>Fit <b>DarwinFPV 1504 2300KV Brushless Motor</b></li><li>Fit <b>M2x26 mm 7075-T6 Aluminium Standoff</b></li><li>Fit <b>Wren-4 PETG-CF Aft Avionics Carrier</b></li><li>Fit <b>Wren-4 stack_spacer_4mm</b></li><li>Fasten with <b>Stainless M2x12 SHCS</b></li><li>Fasten with <b>Stainless M2x4 SHCS</b></li><li>Fasten with <b>Stainless M2x5 SHCS</b></li><li>Fasten with <b>Stainless M2x6 SHCS</b></li><li>Torque <code>aft_carrier_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>aft_carrier_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_damper_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_10</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_11</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_12</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_13</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_14</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_15</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_16</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_6</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_7</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_8</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>motor_screw_9</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>skid_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_bot_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of aft_carrier</li><li>Inspect: Confirm fit of aft_carrier_screw_1</li><li>Inspect: Confirm fit of aft_carrier_screw_2</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-3-install-470-uf-25-v-low-esr-bus-capacitor-and-11-more'>Step 3. Install 470 uF 25 V Low-ESR Bus Capacitor and 11 more</h3><ul class='doc-list'><li>Fit <b>470 uF 25 V Low-ESR Bus Capacitor</b></li><li>Fit <b>AMASS XT30U-M Host Connector</b></li><li>Fit <b>Active 5 V Lost-Model Buzzer (9x5.5 mm)</b></li><li>Fit <b>BetaFPV ELRS Nano 2.4 GHz Receiver</b></li><li>Fit <b>Gemfan Hurricane 4023-3 1.5 mm T-Mount</b></li><li>Fit <b>JHEMCU GHF405AIO 40A FC/ESC AIO</b></li><li>Fit <b>Wren-4 1.5 mm T300 3K CF Top Plate</b></li><li>Fit <b>Wren-4 PETG-CF Landing Skid (left)</b></li><li>Fit <b>Wren-4 PETG-CF Landing Skid (right)</b></li><li>Fit <b>Wren-4 PETG-CF nose camera bracket</b></li><li>Fit <b>Wren-4 Port VTX Harness Clip</b></li><li>Fit <b>Wren-4 Starboard Camera/Antenna Clip</b></li><li>Fasten with <b>M2 Stainless Steel Hex Nut</b></li><li>Torque <code>stack_nut_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_nut_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_nut_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>stack_nut_4</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of bus_capacitor</li><li>Inspect: Confirm fit of buzzer</li><li>Inspect: Confirm fit of cable_clip_port</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-4-install-16x180-mm-non-slip-battery-strap-and-3-more'>Step 4. Install 16x180 mm Non-Slip Battery Strap and 3 more</h3><ul class='doc-list'><li>Fit <b>16x180 mm Non-Slip Battery Strap</b></li><li>Fit <b>AMASS XT30U-F Pack Connector</b></li><li>Fit <b>Wren-4 PETG-CF Aft Antenna Carrier</b></li><li>Fit <b>Wren-4 printed TPU nose camera cradle (BetaFPV H02, 20 deg uptilt)</b></li><li>Fasten with <b>Stainless M2x5 SHCS</b></li><li>Fasten with <b>Stainless M2x6 SHCS</b></li><li>Torque <code>antenna_mount_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_6</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_7</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>prop_screw_8</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_5</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of antenna_mount</li><li>Inspect: Confirm fit of antenna_mount_screw_1</li><li>Inspect: Confirm fit of battery_strap_2</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-5-install-16x180-mm-non-slip-battery-strap-and-1-more'>Step 5. Install 16x180 mm Non-Slip Battery Strap and 1 more</h3><ul class='doc-list'><li>Fit <b>16x180 mm Non-Slip Battery Strap</b></li><li>Fit <b>BetaFPV 2.4 GHz ELRS Antenna</b></li><li>Fasten with <b>Stainless M2x6 SHCS</b></li><li>Torque <code>gimbal_mount_screw_1</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>gimbal_mount_screw_2</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of battery_strap_1</li><li>Inspect: Confirm fit of gimbal_mount_screw_1</li><li>Inspect: Confirm fit of gimbal_mount_screw_2</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h3 id='step-6-install-betafpv-h02-aio-camera-5-8g-25mw-vtx-and-1-more'>Step 6. Install BetaFPV H02 AIO Camera 5.8G 25mW VTX and 1 more</h3><ul class='doc-list'><li>Fit <b>BetaFPV H02 AIO Camera 5.8G 25mW VTX</b></li><li>Fit <b>Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion Pack</b></li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of battery</li><li>Inspect: Confirm fit of camera</li></ul><h3 id='step-7-install-wren-4-one-piece-body-shell-dji-style'>Step 7. Install Wren-4 one-piece body shell (DJI-style)</h3><ul class='doc-list'><li>Fit <b>Wren-4 one-piece body shell (DJI-style)</b></li><li>Adhesive: <b>missing</b> (none specified)</li><li>Inspect: Confirm fit of canopy</li></ul><h3 id='step-8-install-stainless-m2x8-shcs'>Step 8. Install Stainless M2x8 SHCS</h3><ul class='doc-list'><li>Fasten with <b>Stainless M2x8 SHCS</b></li><li>Torque <code>standoff_top_screw_3</code> to <b>0.25 N·m</b> (declared)</li><li>Torque <code>standoff_top_screw_4</code> to <b>0.25 N·m</b> (declared)</li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Adhesive: <b>Loctite 243 (blue)</b></li><li>Inspect: Confirm fit of standoff_top_screw_3</li><li>Inspect: Confirm fit of standoff_top_screw_4</li><li>Inspect: Confirm fastener seating and declared torque</li></ul><h2 id='bring-up-tests'>Bring-up tests</h2><ul class='doc-list'><li>[PASS] <code>bringup_continuity</code> (continuity) — electrical nets continuous / budgeted</li><li>[n/a] <code>bringup_joint_rom</code> (joint_rom) — no movable joints declared</li><li>[n/a] <code>bringup_free_base_hold</code> (free_base_hold) — no free_base_hold evidence recorded; run hold_configuration before claiming bring-up pass</li><li>[n/a] <code>bringup_limit_switch_trip</code> (limit_switch_trip) — no limit_switch sensors declared</li></ul><p class='lede'>artifact_sha256: <code>ba0b68a96bc92bdb57eadbbc5f73ccc0ae6284dacdabe016043e45cf60ced743</code></p></div></details></section>
+  <section class="card" id="assembly-guide"><h2>Drone Small build guide</h2><p><a href="/static/designs/drone-small-build.md" download>Download the guide</a></p><div class="doc">
+<p><strong>Engineering review · Hold the full order.</strong> The target is 20 minutes airborne with a working camera and a documented landing reserve. No aircraft has been built or flown. This guide revises Franklin’s eight assembly steps for a safer build sequence. The archived v0.1 motor directions and 10-minute target are superseded. Keep the propellers off through step 8.</p>
+<h2>1. Resolve these items before ordering</h2>
+<ul>
+<li>Obtain the exact AIO revision, front and rear pad drawings and dimensioned outline. Match the JHEMCUF405PRO target, 25.5 mm square stack, M2 hardware, IMU orientation, DPS310, current sensor, regulator rating and motor outputs. ArduPilot documents ICM42605. The candidate listing specifies ICM42688P. The driver recognizes both families, but the pin mapping and orientation still need confirmation.</li>
+<li>Confirm the motor drawing against <strong>9 mm bolt circle</strong>, four M2 holes spaced 6.364 mm in a square. A 9 mm square pattern would not fit. Check 1.5 mm T-mount, hub screw spacing and shaft. Request matching motor and propeller thrust, current and RPM measurements across the pack voltage range.</li>
+<li>Confirm camera stock and version before printing. The H02 listing showed sold out during review. Verify continuous video without an external OSD, wire order, antenna clearance and RF authorization. The analog feed needs a separate receiver. To record footage, use a receiver with a recorder.</li>
+<li>Confirm the 4S pack dimensions, polarity, lead exit, continuous current and safe reserve from its supplier. Check battery and camera mock-ups on the frame with straps and shell. Reweigh and rerun analysis after any change. The nominal estimate leaves less than three minutes of margin.</li>
+<li>Resolve the open evidence and packaging checks in the fabrication report. Franklin’s generic catalogue lacks several components and its automated fastener schedule is empty. Screw counts below come from the actual assembly instances. Obtain a joint-by-joint fastener and torque review before final assembly.</li>
+</ul>
+<h2>2. Lay out the kit</h2>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Required for one aircraft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Propulsion</td>
+<td>4 DarwinFPV 1504 2300KV motors total, 1 matched Gemfan Hurricane 4023-3 set with two of each direction</td>
+</tr>
+<tr>
+<td>Electronics</td>
+<td>1 verified 40 A FC/ESC AIO, 1 BetaFPV ELRS Nano 2.4 GHz receiver with T antenna, 1 active 5 V buzzer, 1 H02 camera with integrated video transmitter</td>
+</tr>
+<tr>
+<td>Power</td>
+<td>1 ready-made Flywoo P30B 4S1P 3000 mAh XT30 pack, 1 mating airframe XT30, 470 µF 25 V low-ESR polarized capacitor, suitable silicone wire, insulation and strain relief</td>
+</tr>
+<tr>
+<td>Structure</td>
+<td>2 cut carbon plates, 5 M2 × 26 mm standoffs, 4 stack spacers 4 mm high, 2 battery straps, nonslip battery pad, printed parts</td>
+</tr>
+<tr>
+<td>Original screws</td>
+<td>M2 × 4 mm × 16 motors, × 5 mm × 7 camera damper and rear mounts, × 6 mm × 22 props, standoffs, skids and camera, × 8 mm × 2 top plate, × 12 mm × 4 stack, four M2 nuts</td>
+</tr>
+<tr>
+<td>Manual tilt option</td>
+<td>Replace original damper and cradle. Omit four damper M2 × 5 and two mount M2 × 6 screws. Trial fit four M2 × 10 through-bolts, two low-profile M2 × 10 pivot bolts, locking nuts, washers, two 1 mm friction shims and narrow cable ties. Verify engagement and clearances before use.</td>
+</tr>
+</tbody>
+</table>
+<p>The old $166.91 estimate excludes delivery, tax and ground equipment. It is not a current quote. Have a compatible 2.4 GHz ELRS transmitter, 5.8 GHz analog receiver, balance charger approved for this pack, digital scale, calipers, hex drivers, solder station, ventilation, eye protection, heat shrink, multimeter, current limiter, USB data cable and a computer with Mission Planner available.</p>
+<h2>3. Manufacture and dry-fit</h2>
+<ol>
+<li>Open the Franklin device archive and inspect the structural STEP assembly. Use millimetres. Have a carbon specialist cut the 2.5 mm unibody and 1.5 mm top plate from the two geometry/dxf profiles. Check scale against the 142 × 194 mm unibody envelope and the stack pattern. The plate, spacer and standoff STL files are reference shapes. Use the specified structural materials.</li>
+<li>Print the two skids, aft carrier, antenna mount and both cable clips from geometry/print. The design calls for PETG-CF. On a Prusa MK4S use a suitable wear-resistant nozzle and the filament maker’s profile. Print the PETG canopy rim down with supports, four perimeters and a 0.4 mm nozzle. Check hole fit with a coupon. Remove supports and verify no delamination, interference or sharp edges.</li>
+<li>Face the nose with its four small camera holes forward. Fit the skids, aft carrier and five standoffs. The lower standoff bolts are M2 × 6. Top positions 1, 2 and 5 take M2 × 6, positions 3 and 4 take M2 × 8 with their clips. Leave the top open. Test battery straps and USB access now.</li>
+<li>Fit four motors with four M2 × 4 screws each, measuring protrusion through the plate first. Reject screws that touch windings or give inadequate engagement. Check free rotation. Use manufacturer torque specifications for each joint. The legacy blanket torque is unverified.</li>
+<li>Trial-fit the four stack screws, spacers, insulated controller and nuts. Keep the board arrow forward or document the actual rotation for setup. Keep metal and exposed pads clear of conductive carbon. Remove electronics before soldering.</li>
+</ol>
+<h2>4. Choose a camera mount</h2>
+<p><strong>Recommended prototype option — manual tilt.</strong> Adjust on the ground with the battery disconnected. This hinge has no stabilization or in-flight motion. The legacy 20° upward cradle cannot point down.</p>
+<ol>
+<li>Generate the tilt folder with tilt.py or use the included STL files. Print one PETG fork with its broad mounting face on the bed and one saddle with its flat floor down. Start with 0.2 mm layers and four walls. Check the 2.3 mm holes and two pivot axes with a coupon. Inspect for layer splitting before loading.</li>
+<li>Mount the fork under the nose, arms forward. Its mounting holes are 7 × 20 mm on center. Use washers and locking nuts, verifying no electronic contact. The original four 5 mm screws are too short for this through-bolted stack.</li>
+<li>Put the saddle between the ears, with one 1 mm shim per side. Insert a separate low-profile bolt from inside each cheek outward. Keep heads below the available 2.6 mm side gap and the center free. Tighten only enough to resist slipping. Verify full locking engagement. Change bolt length if necessary.</li>
+<li>Place the camera on a thin insulating pad. Secure it through the slots without crushing the PCB or covering the lens or antenna. Ensure the ties clear components. Route a flexible service loop with strain relief, clear of the pivot and props. Check forward, 45° down and vertical views against a grid. Mark positions. Verify the camera holds its angle when gently shaken.</li>
+<li>The CAD sweep used a 47 × 14.8 × 12.5 mm box. Minimum nominal clearance to level ground was 7.2 mm. Verify the real antenna, lens, bolt heads, cable, canopy and skid flex at all angles. Reject any contact. Recheck balance with the camera forward and down.</li>
+</ol>
+<p>For the original fixed build, use the PETG-CF damper and TPU cradle instead. For in-flight tilt, budget for a servo, linkage, power and a compatible signal output. That option still needs an electrical and mechanical redesign.</p>
+<h2>5. Wire with all power disconnected</h2>
+<p>Use the exact revision’s pad diagram. Stop if a pad or voltage is uncertain. The Franklin harness table groups several conductors in one row. Measure each route with slack before cutting. Avoid extending motor leads unnecessarily.</p>
+<table>
+<thead>
+<tr>
+<th>Connection</th>
+<th>Check before power</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>XT30 to battery pads</td>
+<td>Positive to BAT+, return to GND. Independently meter the pack and connector. Place the polarized capacitor across these pads with its marked negative lead to GND. Insulate and secure it.</td>
+</tr>
+<tr>
+<td>Motors</td>
+<td>Three phase leads per motor to its assigned ESC group. Trace the physical pads to the logical outputs in step 8. Never join phases.</td>
+</tr>
+<tr>
+<td>ELRS Nano</td>
+<td>Verified supply and common ground, receiver TX to FC RX1 and receiver RX to FC TX1. Secure the antenna away from carbon, props and power wiring.</td>
+</tr>
+<tr>
+<td>H02</td>
+<td>Verified regulated 5 V and ground. Verify the exact revision’s video path and pin sequence. Wire colors changed between versions. Keep antenna attached, provide airflow and never apply pack voltage.</td>
+</tr>
+<tr>
+<td>Buzzer</td>
+<td>Use the board’s specified buzzer supply and switched return for the correct active buzzer. Verify the driver rating.</td>
+</tr>
+</tbody>
+</table>
+<p>Route power separately from sensitive signals. Secure every lead, isolate solder joints and inspect both board faces for bridges. Meter for a persistent short across the battery input and for unintended continuity to carbon. Do not connect a pack until polarity and isolation pass.</p>
+<h2>6. Firmware and radio</h2>
+<ol>
+<li>With the props off and pack disconnected, connect USB. Identify the board, back up existing firmware settings and record the revision. Check the <a href="https://ardupilot.org/copter/docs/common-jhemcuf405pro.html">board documentation</a>. If it lacks an ArduPilot bootloader, follow the official <a href="https://ardupilot.org/copter/docs/common-loading-firmware-onto-chibios-only-boards.html">first installation procedure</a> for the confirmed target. An APJ is for a compatible bootloader. Never select firmware by processor alone.</li>
+<li>The reviewed release is ArduCopter 4.7.3, JHEMCUF405PRO, board ID 1412. Check the installed version, save defaults, and compare review.param line by line. Do not import the archived starter file. Reboot after frame or serial changes and read back every setting. Resolve all unknown parameters. Keep all arming checks enabled.</li>
+<li>Select Quad X. Verify attitude display on a level surface and tilt the frame in each direction. Calibrate accelerometers per Mission Planner. This design has no GPS or compass. If pre-arm fails, diagnose the message. Never bypass it.</li>
+<li>Bind the radio using matching ELRS versions and region. Use CRSF on UART1, enable the ELRS 420 kbaud option while preserving other RC options, and calibrate sticks. Verify throttle minimum, centers, directions and switch positions. Confirm channel 5 selects AltHold, Stabilize and Land in the intended order. Configure an accessible safe disarm control and confirm its behavior with props off.</li>
+<li>Use Land for radio loss and low battery. No return-to-home is available. Review battery thresholds against supplier limits and measured sag. The simulated capacity triggers at 750 and 600 mAh remaining assume an accurate current sensor. Plan to land before triggering either one.</li>
+</ol>
+<h2>7. First power and closure</h2>
+<p>Use a current-limited first battery connection on a clear nonconductive surface. Disconnect immediately for unexpected current, heat, odor, smoke, resets or rail voltage. Verify battery and regulated rails first. Add peripherals one at a time with power removed between changes. Confirm live video, link telemetry and buzzer. Compare reported voltage and current with reference instruments under a safe known load. Calibrate before relying on reported capacity. Use the limiter only as appropriate for initial electronics checks.</p>
+<p>Fit the top plate, clips and canopy without pinching wires. Leave the barometer vent clear. Secure the pack with both straps, check its separation from screw ends, and verify balance against the modeled center approximately 11.8 mm aft of the CAD origin. Record actual all-up mass including any required compliance equipment. Charge only with the correct balance profile under supervision, following pack and charger instructions.</p>
+<h2>8. Motor and failsafe checks with props removed</h2>
+<p>View from above with the nose forward. The <a href="https://ardupilot.org/copter/docs/connect-escs-and-motors.html">ArduPilot Quad X diagram</a> and the actual motor test take precedence over legacy blade graphics. Test letters follow perimeter order.</p>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Motor</th>
+<th>Position</th>
+<th>Rotation viewed from above</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>1</td>
+<td>Front right</td>
+<td>Counterclockwise</td>
+</tr>
+<tr>
+<td>B</td>
+<td>4</td>
+<td>Rear right</td>
+<td>Clockwise</td>
+</tr>
+<tr>
+<td>C</td>
+<td>2</td>
+<td>Rear left</td>
+<td>Counterclockwise</td>
+</tr>
+<tr>
+<td>D</td>
+<td>3</td>
+<td>Front left</td>
+<td>Clockwise</td>
+</tr>
+</tbody>
+</table>
+<p>Verify ESC protocol support before motor testing. Test each motor briefly at low output with the aircraft secured. If position or direction differs, disconnect power, resolve mapping or ESC settings and repeat all four. Verify the radio-loss indication and configured action following the <a href="https://ardupilot.org/copter/docs/radio-failsafe.html">radio failsafe procedure</a>. A stationary vehicle may disarm. Test battery indication with a safe controlled source, never by deliberately exhausting a flight pack. Check for resets with camera and radio operating. Save the parameter backup, logs and photos.</p>
+<h2>9. Release to controlled flight tests</h2>
+<p>Proceed only after an experienced operator reviews the build, clearances, reserve, flight area and <a href="https://ardupilot.org/copter/docs/common-prearm-safety-checks.html">pre-arm checks</a>. At roughly 422 g in the original model, check <a href="https://www.faa.gov/uas/getting_started/register_drone">FAA registration</a>, <a href="https://www.faa.gov/uas/getting_started/remote_id">Remote ID</a>, airspace, pilot and local radio requirements in the US. Include any additional hardware in mass and energy estimates.</p>
+<p>With power disconnected, install matched propellers per the verified rotation table and manufacturer instructions. Check hub engagement, all tips and clearances. Start with short, low, line-of-sight hovers in calm conditions at a suitable open site. AltHold requires active lateral control. Land immediately for drift beyond control, oscillation, power warnings or abnormal behavior. Inspect logs, vibration, temperature, fasteners and battery after each step. Progress to longer flights only after consistent results. Do not test radio loss by switching off the transmitter in flight.</p>
+<h2>10. Acceptance record</h2>
+<p>Record build revision, pilot, date, site, wind, pack ID and condition, measured mass, camera angle, firmware and parameter hash, takeoff and landing times, minimum voltage, consumed mAh, landing reserve, video continuity, anomalies and log filename. Count only actual powered airborne time. Require repeat flights of at least 1,200 seconds each with camera operating and the predetermined reserve remaining. A landing below reserve or an interrupted feed fails the test. Keep physical validation open until the records are reviewed.</p></div></section>
 
   <section class="card" id="evidencePanel">
     <h2>Check results</h2>
@@ -197,14 +348,14 @@ td {
         <h3 style="margin:.2rem 0 .4rem;font-size:.86rem;">ORDER (24)</h3>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
           <thead><tr><th>Qty</th><th>Part ID</th><th>Order As (Designation)</th><th>Role</th></tr></thead>
-          <tbody><tr><td>1</td><td><code>active_5v_buzzer_9mm</code></td><td><code>9x5.5 mm 5V Active Lost-Model Buzzer</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>amass_xt30u_f</code></td><td><code>XT30 plug already fitted to the Flywoo pack (do not order separately)</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>amass_xt30u_m</code></td><td><code>AMASS XT30U-M Male Connector</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>betafpv_elrs_24g_t_antenna</code></td><td><code>BetaFPV 2.4GHz T-Antenna (included w/ ELRS Nano)</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>betafpv_elrs_nano_24g</code></td><td><code>BetaFPV ELRS Nano 2.4GHz Receiver + T-Antenna</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>betafpv_h02_aio_camera_25mw</code></td><td><code>BetaFPV H02 AIO Camera 5.8G 25mW VTX</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>darwinfpv_1504_2300kv</code></td><td><code>DarwinFPV 1504 2300KV Motor (4 pcs)</code></td><td class='muted'>actuator</td></tr><tr><td>1</td><td><code>flywoo_explorer_p30b_4s1p_3000mah</code></td><td><code>Flywoo Explorer Molicell P30B 18650 4S1P 3000mAh Lionpack Battery (XT30)</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_1</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_2</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_3</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_4</code></td><td><code>Gemfan Hurricane 4023-3 4-inch 3-blade prop, CCW (one of four in a single 2 CW + 2 CCW set: order ONE set for all four lines)</code></td><td class='muted'>transmission</td></tr><tr><td>4</td><td><code>iso4762_m2x12_ss</code></td><td><code>ISO 4762 M2x12 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>16</td><td><code>iso4762_m2x4_ss</code></td><td><code>ISO 4762 M2x4 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>7</td><td><code>iso4762_m2x5_ss</code></td><td><code>ISO 4762 M2x5 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>22</td><td><code>iso4762_m2x6_ss</code></td><td><code>ISO 4762 M2x6 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>2</td><td><code>iso4762_m2x8_ss</code></td><td><code>ISO 4762 M2x8 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>iso_4032_m2_ss_nut</code></td><td><code>ISO 4032 M2 304 SS Hex Nut</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>jhemcu_ghf405aio_40a</code></td><td><code>JHEMCU GHF405AIO 40A STM32F405 ICM42688P DPS310 AIO</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>panasonic_470uf_25v</code></td><td><code>470uF 25V Low-ESR Electrolytic Capacitor</code></td><td class='muted'>fastener</td></tr><tr><td>2</td><td><code>wren4_battery_strap_16x180</code></td><td><code>16x180 mm micro Li-Ion battery strap (2 pcs)</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>wren4_stack_spacer_4mm</code></td><td><code>M2 4mm POM/silicone spacer</code></td><td class='muted'>structure</td></tr><tr><td>5</td><td><code>wren4_standoff_m2x26</code></td><td><code>M2x26 mm Aluminium Hex/Round Standoff OD 4mm (5 pcs)</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>wren4_wiring_harness_allowance</code></td><td><code>16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Loom Kit</code></td><td class='muted'>structure</td></tr></tbody>
+          <tbody><tr><td>1</td><td><code>active_5v_buzzer_9mm</code></td><td><code>9x5.5 mm 5V Active Lost-Model Buzzer</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>amass_xt30u_f</code></td><td><code>XT30 plug already fitted to the Flywoo pack (do not order separately)</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>amass_xt30u_m</code></td><td><code>AMASS XT30U-M Male Connector</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>betafpv_elrs_24g_t_antenna</code></td><td><code>BetaFPV 2.4GHz T-Antenna (included w/ ELRS Nano)</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>betafpv_elrs_nano_24g</code></td><td><code>BetaFPV ELRS Nano 2.4GHz Receiver + T-Antenna</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>betafpv_h02_aio_camera_25mw</code></td><td><code>BetaFPV H02 AIO Camera 5.8G 25mW VTX</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>darwinfpv_1504_2300kv</code></td><td><code>DarwinFPV 1504 2300KV Motor (4 pcs)</code></td><td class='muted'>actuator</td></tr><tr><td>1</td><td><code>flywoo_explorer_p30b_4s1p_3000mah</code></td><td><code>Flywoo Explorer Molicell P30B 18650 4S1P 3000mAh Lionpack Battery (XT30)</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_1</code></td><td><code>Gemfan 4023-3 · buy one matched four-prop set in total. Use the build guide for rotation.</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_2</code></td><td><code>Gemfan 4023-3 · buy one matched four-prop set in total. Use the build guide for rotation.</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_3</code></td><td><code>Gemfan 4023-3 · buy one matched four-prop set in total. Use the build guide for rotation.</code></td><td class='muted'>transmission</td></tr><tr><td>1</td><td><code>gemfan_hurricane_4023_3_4</code></td><td><code>Gemfan 4023-3 · buy one matched four-prop set in total. Use the build guide for rotation.</code></td><td class='muted'>transmission</td></tr><tr><td>4</td><td><code>iso4762_m2x12_ss</code></td><td><code>ISO 4762 M2x12 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>16</td><td><code>iso4762_m2x4_ss</code></td><td><code>ISO 4762 M2x4 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>7</td><td><code>iso4762_m2x5_ss</code></td><td><code>ISO 4762 M2x5 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>22</td><td><code>iso4762_m2x6_ss</code></td><td><code>ISO 4762 M2x6 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>2</td><td><code>iso4762_m2x8_ss</code></td><td><code>ISO 4762 M2x8 304 SS SHCS</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>iso_4032_m2_ss_nut</code></td><td><code>ISO 4032 M2 304 SS Hex Nut</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>jhemcu_ghf405aio_40a</code></td><td><code>JHEMCU GHF405AIO 40A STM32F405 ICM42688P DPS310 AIO</code></td><td class='muted'>fastener</td></tr><tr><td>1</td><td><code>panasonic_470uf_25v</code></td><td><code>470uF 25V Low-ESR Electrolytic Capacitor</code></td><td class='muted'>fastener</td></tr><tr><td>2</td><td><code>drone_small_battery_strap_16x180</code></td><td><code>16x180 mm micro Li-Ion battery strap (2 pcs)</code></td><td class='muted'>fastener</td></tr><tr><td>4</td><td><code>drone_small_stack_spacer_4mm</code></td><td><code>M2 4mm POM/silicone spacer</code></td><td class='muted'>structure</td></tr><tr><td>5</td><td><code>drone_small_standoff_m2x26</code></td><td><code>M2x26 mm Aluminium Hex/Round Standoff OD 4mm (5 pcs)</code></td><td class='muted'>structure</td></tr><tr><td>1</td><td><code>drone_small_wiring_harness_allowance</code></td><td><code>16/20/22/24 AWG Silicone Wire + JST-SH/SH1.0 Loom Kit</code></td><td class='muted'>structure</td></tr></tbody>
         </table></div>
       </div>
       <div>
         <h3 style="margin:.2rem 0 .4rem;font-size:.86rem;">FABRICATE / PRINT (11)</h3>
         <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table>
           <thead><tr><th>Qty</th><th>Part ID</th><th>Process / Detail</th></tr></thead>
-          <tbody><tr><td>1</td><td><code>wren4_aft_carrier</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_antenna_mount</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_body_shell_petg</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_cable_clip_port</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_cable_clip_stbd</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_gimbal_damper_mount</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_h02_camera_cradle</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_landing_skid_left</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_landing_skid_right</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_top_plate_cf_1p5mm</code></td><td class='muted'>made rather than bought (structure); the geometry is in the design</td></tr><tr><td>1</td><td><code>wren4_unibody_cf_2p5mm</code></td><td class='muted'>made rather than bought (structure); the geometry is in the design</td></tr></tbody>
+          <tbody><tr><td>1</td><td><code>drone_small_aft_carrier</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_antenna_mount</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_body_shell_petg</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_cable_clip_port</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_cable_clip_stbd</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_gimbal_damper_mount</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_h02_camera_cradle</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_landing_skid_left</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_landing_skid_right</code></td><td class='muted'>made rather than bought (custom); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_top_plate_cf_1p5mm</code></td><td class='muted'>made rather than bought (structure); the geometry is in the design</td></tr><tr><td>1</td><td><code>drone_small_unibody_cf_2p5mm</code></td><td class='muted'>made rather than bought (structure); the geometry is in the design</td></tr></tbody>
         </table></div>
       </div>
     </div>
@@ -216,7 +367,7 @@ td {
     <p><span class='pill pill-present'>present</span> 5 connectors, 13 wire cuts, plus WireViz-compatible YAML.</p><div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table><thead><tr><th>Label</th><th>Net</th><th>From</th><th>To</th><th>Cut Length</th><th>AWG</th></tr></thead><tbody><tr><td><code>W001</code></td><td>main_battery</td><td><code>battery.power</code></td><td><code>fc_aio.battery</code></td><td>120.1 mm</td><td>16</td></tr><tr><td><code>W002</code></td><td>bus_capacitor</td><td><code>battery.power</code></td><td><code>bus_capacitor.power</code></td><td>117.1 mm</td><td>18</td></tr><tr><td><code>W003</code></td><td>motor_phases_1</td><td><code>fc_aio.esc_1</code></td><td><code>motor_1.phases</code></td><td>159.3 mm</td><td>20</td></tr><tr><td><code>W004</code></td><td>motor_phases_2</td><td><code>fc_aio.esc_2</code></td><td><code>motor_2.phases</code></td><td>129.3 mm</td><td>20</td></tr><tr><td><code>W005</code></td><td>motor_phases_3</td><td><code>fc_aio.esc_3</code></td><td><code>motor_3.phases</code></td><td>159.3 mm</td><td>20</td></tr><tr><td><code>W006</code></td><td>motor_phases_4</td><td><code>fc_aio.esc_4</code></td><td><code>motor_4.phases</code></td><td>129.3 mm</td><td>20</td></tr><tr><td><code>W007</code></td><td>avionics_5v</td><td><code>fc_aio.bec_5v</code></td><td><code>buzzer.power</code></td><td>76.8 mm</td><td>24</td></tr><tr><td><code>W008</code></td><td>avionics_5v</td><td><code>buzzer.power</code></td><td><code>radio_receiver.power</code></td><td>73.7 mm</td><td>24</td></tr><tr><td><code>W009</code></td><td>avionics_5v</td><td><code>fc_aio.bec_5v</code></td><td><code>fc_aio.cam_5v</code></td><td>91.1 mm</td><td>24</td></tr><tr><td><code>W010</code></td><td>avionics_5v</td><td><code>fc_aio.cam_5v</code></td><td><code>camera.power</code></td><td>149.7 mm</td><td>24</td></tr><tr><td><code>W011</code></td><td>rc_crsf</td><td><code>radio_receiver.crsf</code></td><td><code>fc_aio.crsf</code></td><td>85.2 mm</td><td>missing</td></tr><tr><td><code>W012</code></td><td>rc_antenna_rf</td><td><code>radio_receiver.antenna</code></td><td><code>rc_antenna.feed</code></td><td>83.1 mm</td><td>missing</td></tr><tr><td><code>W013</code></td><td>buzzer_ctrl</td><td><code>fc_aio.buzzer_out</code></td><td><code>buzzer.ctrl</code></td><td>77.9 mm</td><td>missing</td></tr></tbody></table></div><details style='margin-top:.6rem;'><summary style='cursor:pointer;color:var(--accent);'>WireViz YAML (harness/harness.wireviz.yaml)</summary><pre># WireViz-compatible harness derived deterministically from harness/harness.json.
 # EMC/SI and hardware crimp/continuity bench verification remain open (physical_validation: false).
 metadata:
-  title: wren4_budget_camera_quadcopter
+  title: drone_small_budget_camera_quadcopter
   source_schema: franklin.harness_package.v1
   artifact_sha256: d12a2a034b24d0e57963f462206ac543c385ed348f9d36872f58fe352f662100
   physical_validation: false
@@ -475,88 +626,7 @@ connections:
   <section class="card grid-2">
     <div>
       <h2>Firmware and configuration</h2>
-      <p><span class='pill pill-partial'>partial</span> Target board: <code>JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)</code> &middot; Firmware: <code>ArduCopter &gt;= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)</code></p>
-      <details style='margin-top:.5rem;'><summary style='cursor:pointer;color:var(--accent);'>firmware/config/wren4_arducopter_starter.param</summary><pre># Wren-4 Budget 4-inch Camera Quadcopter Starter ArduCopter Parameter File
-# Target Board: JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)
-# Firmware: ArduCopter &gt;= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)
-# Status: UNFLOWN STARTER PARAMETERS -- BENCH VERIFICATION REQUIRED (physical_validation: false)
-#
-# FIRST-BUILD SAFETY (read before the first power-up):
-# 0. Props OFF for every bench step. Use a smoke stopper (or a 1 A fuse) on the first battery plug-in.
-#    Charge the Flywoo 4S Li-ion pack only on a balance charger set to Li-ion, 4S, max 4.20 V/cell.
-# 1. Flashing: JHEMCUF405PRO docs warn that devices on USART1/3/4 can block DFU flashing; if the board
-#    will not enter DFU, unplug the ELRS receiver RX wire while flashing.
-# 2. Motor order and direction (props off, Mission Planner &gt; Motor Test): 1=front-right CW,
-#    2=rear-left CW, 3=front-left CCW, 4=rear-right CCW. Swap any two motor wires to reverse one.
-# 3. Calibrate BATT_VOLT_MULT against a multimeter so the low-battery land action triggers correctly.
-# 4. Camera: BetaFPV H02 runs on 5 V only. Check which wire is red (5 V) on YOUR H02 version before
-#    soldering; BetaFPV changed the wire order between versions. Set the VTX channel with its button
-#    and match it on your goggles/receiver.
-# 5. No GPS: there is no return-to-home. Fly in AltHold within sight, in calm air, over grass.
-#    Radio loss or low battery makes the drone LAND where it is.
-
-# --- Airframe &amp; ESC (4-inch Deadcat quad, DarwinFPV 1504 2300KV, GHF405AIO 40A, DShot600) ---
-FRAME_CLASS,1
-FRAME_TYPE,1
-MOT_PWM_TYPE,6
-SERVO1_FUNCTION,33
-SERVO2_FUNCTION,34
-SERVO3_FUNCTION,35
-SERVO4_FUNCTION,36
-
-# --- Battery monitor: Flywoo Explorer 4S1P Molicel P30B 3000 mAh Li-ion ---
-BATT_MONITOR,4
-BATT_CAPACITY,3000
-BATT_ARM_VOLT,14.0
-BATT_LOW_VOLT,12.8
-BATT_CRT_VOLT,12.0
-BATT_FS_LOW_ACT,1
-BATT_FS_CRT_ACT,1
-
-# --- Radio: BetaFPV ELRS Nano on SERIAL1 (CRSF) ---
-SERIAL1_PROTOCOL,23
-SERIAL1_BAUD,416
-RC_PROTOCOLS,512
-# Radio-loss failsafe: land
-FS_THR_ENABLE,3
-
-# --- Unused UARTs (no GPS / optical flow / gimbal / digital OSD on Wren-4) ---
-SERIAL2_PROTOCOL,-1
-SERIAL3_PROTOCOL,-1
-SERIAL4_PROTOCOL,-1
-SERIAL6_PROTOCOL,-1
-GPS1_TYPE,0
-COMPASS_ENABLE,0
-OSD_TYPE,0
-
-# --- Beginner flight modes on the radio&#x27;s mode switch ---
-# AltHold holds height by barometer (still drifts sideways: no GPS). Stabilize = manual throttle.
-FLTMODE1,2
-FLTMODE2,2
-FLTMODE3,0
-FLTMODE4,0
-FLTMODE5,9
-FLTMODE6,9
-
-# --- Buzzer &amp; pre-arm checks ---
-NTF_BUZZ_TYPES,1
-ARMING_CHECK,1
-</pre></details><details style='margin-top:.5rem;'><summary style='cursor:pointer;color:var(--accent);'>firmware/firmware_manifest.json</summary><pre>{
-  &quot;assembly_id&quot;: &quot;wren4_budget_camera_quadcopter&quot;,
-  &quot;binary_files&quot;: [],
-  &quot;bound_artifacts&quot;: {},
-  &quot;config_files&quot;: [
-    &quot;firmware/config/wren4_arducopter_starter.param&quot;
-  ],
-  &quot;firmware_family&quot;: &quot;ArduCopter &gt;= 4.6.0 (stock JHEMCUF405PRO build; no GPS, no compass, no OSD needed)&quot;,
-  &quot;flashed&quot;: false,
-  &quot;physical_validation&quot;: false,
-  &quot;schema&quot;: &quot;franklin.device_package.firmware.v0.1&quot;,
-  &quot;source_files&quot;: [],
-  &quot;target_board&quot;: &quot;JHEMCU GHF405AIO 40A (ArduPilot target: JHEMCUF405PRO)&quot;
-}
-</pre></details>
-    </div>
+<p>ArduCopter 4.7.3 was tested in simulation. Board revision, physical motor mapping and calibration remain unverified. <strong>Do not load the archived starter file.</strong> Use the <a href="#assembly-guide">updated build guide</a> for the Quad X direction table.</p></div>
 
   </section>
 
@@ -570,7 +640,7 @@ ARMING_CHECK,1
 # and remain authoritative in device-manifest.json.
 okh-manifest-version: 1.0.0
 manifest-language: en
-title: Small Drone v0.1
+title: Drone Small v0.1
 description: Budget camera quadcopter
 version: 0.1.0
 development-stage: prototype
