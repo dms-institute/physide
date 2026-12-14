@@ -44,9 +44,19 @@ def run(tmp, case):
         MOT_THST_HOVER=0.3263,
         RC7_OPTION=0,
     )
-    if case == "wind":
+    hold = case in ("hold", "hold-wind")
+    long_run = case in ("endurance", "hold")
+    if hold:
+        sim.update(GPS1_TYPE=1, COMPASS_ENABLE=1, FLTMODE1=5, FLTMODE2=5)
+    if case in ("wind", "hold-wind"):
         sim.update(SIM_WIND_SPD=4, SIM_WIND_DIR=90)
-    (Path(tmp) / "model.json").write_bytes((here / "model.json").read_bytes())
+    model = json.loads((here / "model.json").read_text())
+    if hold:
+        ratio = (model["mass"] + 0.015) / model["mass"]
+        model["mass"] += 0.015
+        model["hoverThrOut"] *= ratio
+        model["refCurrent"] = model["refCurrent"] * ratio**1.5 + 0.025
+    (Path(tmp) / "model.json").write_text(json.dumps(model))
     overlay = Path(tmp) / "sitl.parm"
     overlay.write_text("".join(f"{k} {v}\n" for k, v in sim.items()))
     proc = subprocess.Popen(
@@ -56,7 +66,7 @@ def run(tmp, case):
             "5",
             "-w",
             "-s",
-            "15" if case == "endurance" else "6",
+            "15" if long_run else "6",
             "--model",
             "x:model.json",
             "--defaults",
@@ -108,10 +118,8 @@ def run(tmp, case):
         motors = []
         events = []
         battery = []
-        deadline = time.monotonic() + (360 if case == "endurance" else 65)
-        while time.monotonic() < deadline and t < (
-            1310 if case == "endurance" else 125
-        ):
+        deadline = time.monotonic() + (360 if long_run else 65)
+        while time.monotonic() < deadline and t < (1310 if long_run else 125):
             msg = m.recv_match(blocking=True, timeout=1)
             if not msg:
                 continue
@@ -175,8 +183,8 @@ def run(tmp, case):
                     throttle,
                     1500,
                     1800
-                    if (case in ("land", "wind") and age > 15)
-                    or (case == "endurance" and age > 1210)
+                    if (case in ("land", "wind", "hold-wind") and age > 15)
+                    or (long_run and age > 1210)
                     else 1100,
                     1500,
                     1500,
@@ -199,7 +207,7 @@ def run(tmp, case):
             if case == "radio"
             else True
         )
-        if case == "endurance":
+        if long_run:
             ok = bool(
                 battery
                 and 20 <= battery[-1][3] <= 100
@@ -207,12 +215,13 @@ def run(tmp, case):
                 and start
                 and t - start >= 1210
                 and all(
-                    row[3] > 0.5 and row[1] == "ALT_HOLD"
+                    row[3] > 0.5 and row[1] == ("LOITER" if hold else "ALT_HOLD")
                     for row in trace
                     if 8 < row[0] - start < 1208
                 )
             )
         return dict(
+            model=model,
             max_drift_m=round(drift, 2) if origin else None,
             motors=motors,
             readback=actual,
@@ -223,6 +232,14 @@ def run(tmp, case):
             arm_s=start,
             disarmed=landed,
             passed=ok
+            and (
+                not hold
+                or (
+                    origin is not None
+                    and drift < 5
+                    and any(r[1] == "LOITER" and r[2] for r in trace)
+                )
+            )
             and landed
             and peak > 1
             and abs(alt) < 0.6
@@ -235,7 +252,7 @@ def run(tmp, case):
         print((Path(tmp) / "out").read_text(errors="ignore")[:550])
 
 
-cases = ["land", "low", "radio", "wind", "endurance"]
+cases = ["land", "low", "radio", "wind", "endurance", "hold", "hold-wind"]
 for case in sys.argv[3:] or cases:
     if case not in cases:
         raise ValueError(case)
