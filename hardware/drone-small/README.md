@@ -2,6 +2,8 @@
 
 **Hold the full order.** Read the [build guide](../../public/static/designs/drone-small-build.md) before using the [archived drawings](../small-drone-v0.1/). Hardware validation is open. The old starter file reverses the Quad X directions. Never apply it.
 
+**Current prototype** · Start with the [open-deck order review](order/README.md) and updated build guide. The enclosed baseline, original tilt and no-GPS settings below are retained for regression comparisons.
+
 ## What ran
 
 | Test | Result | Interpretation |
