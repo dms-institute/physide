@@ -1,0 +1,10 @@
+{
+ "mass":0.421569, "diagonal_size":0.19616, "disc_area":0.032429,
+ "refVoltage":16.0, "refCurrent":5.081, "maxVoltage":16.8,
+ "refBatRes":0.065, "battCapacityAh":3.0, "hoverThrOut":0.3263,
+ "refSpd":10, "refAngle":25, "refAlt":0, "refTempC":20, "num_motors":4,
+ "motor1_position":[0.0678,0.088,0],
+ "motor2_position":[-0.0562,-0.064,0],
+ "motor3_position":[0.0678,-0.088,0],
+ "motor4_position":[-0.0562,0.064,0]
+}
