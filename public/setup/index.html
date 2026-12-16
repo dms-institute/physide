@@ -4,12 +4,17 @@
 <body class="public-site"><header class="site-head"><a class="wordmark" href="/">PhysIDE</a>
 <nav class="site-nav"><a href="/designs/">Hardware Repository</a><a href="/drones/">Drones</a></nav></header>
 <main class="site-main"><h1>Install Franklin Studio</h1>
-<p>Clone the <a href="https://github.com/dmsinstitute/franklin">Franklin repository</a> and install its Python package. Requires Python 3.12 or newer.</p>
-<pre><code>git clone https://github.com/dmsinstitute/franklin.git
+<p>Clone the <a href="https://github.com/dms-institute/franklin">Franklin repository</a> and install its Python package. Requires Python 3.12 or newer.</p>
+<pre><code>git clone https://github.com/dms-institute/franklin.git
 cd franklin
 python3 -m venv .venv
 . .venv/bin/activate
 pip install -e '.[cad]'
 python -m physical_agent design-studio</code></pre>
 <p>Open <a href="http://127.0.0.1:8788/studio">your local Studio</a>. Download a device package from the <a href="/designs/">catalog</a> and import it from Studio’s File menu.</p>
+<h2>Run privately</h2>
+<p>Studio listens only on 127.0.0.1. To keep designs and prompts on your computer, start it without cloud AI providers. Add a local Ollama or LM Studio model if you want AI chat.</p>
+<pre><code>python -m physical_agent design-studio
+python -m physical_agent design-studio --ollama MODEL_ID</code></pre>
+<p>Do not set <code>FRANKLIN_LLM_URL</code> to a cloud endpoint. Check <a href="http://127.0.0.1:8788/api/ai-mode/status">AI status</a> reports <code>provider: none</code> or a 127.0.0.1 endpoint. The source is also on <a href="https://git.dmsinstitute.org/DMSI/franklin">DMSI Git</a>. To host this website too, see <a href="https://github.com/dms-institute/physide#host-your-own-site">Host your own site</a>.</p>
 </main></body></html>
