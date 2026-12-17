@@ -76,6 +76,39 @@
         <label><input name="confirm" type="checkbox" required> I confirm this replacement was installed</label>
         <button type="submit">Confirm installation</button>
       </form>
+      <details>
+        <summary>Acoustic recordings and spectrograms</summary>
+        <p>Record with a phone or USB microphone, or attach an audio file. Match operating conditions and microphone placement for comparisons.</p>
+        <form id="device-audio">
+          <label>Recording label <input name="label" required maxlength="120" placeholder="Baseline or post-repair"></label>
+          <label>RPM <input name="rpm" type="number" min="0" step="any"></label>
+          <label>Temperature (°C) <input name="temperature" type="number" step="any"></label>
+          <label>Load and operating conditions <input name="load" maxlength="240"></label>
+          <label>Microphone and position <input name="position" required maxlength="240"></label>
+          <label>Audio file (up to 20 MB and 60 seconds) <input name="audio" type="file" accept="audio/*"></label>
+          <button type="button" id="start-audio">Record microphone</button>
+          <button type="button" id="stop-audio" disabled>Stop recording</button>
+          <button type="submit">Attach recording</button>
+        </form>
+        <label>Baseline <select id="audio-baseline"></select></label>
+        <label>Comparison <select id="audio-comparison"></select></label>
+        <button type="button" id="compare-audio">Show spectrograms</button>
+        <p id="audio-status" role="status"></p>
+        <div id="audio-plots"></div>
+      </details>
+      <details>
+        <summary>Ultrasonic leak check</summary>
+        <p>Log readings from an optional external directional ultrasonic receiver. Use consistent receiver settings, distance, and pressure for before and after readings.</p>
+        <form id="device-leak">
+          <label>Suspected location <input name="location" required maxlength="240"></label>
+          <label>Meter or probe <input name="probe" required maxlength="120"></label>
+          <label>Reading unit or meter scale <input name="unit" required maxlength="60"></label>
+          <label>Before <input name="before" type="number" step="any" required></label>
+          <label>After <input name="after" type="number" step="any"></label>
+          <label>Pressure, distance, settings, and repair notes <textarea name="conditions" required></textarea></label>
+          <button type="submit">Save leak check</button>
+        </form>
+      </details>
       <h4>Service history</h4>
       <ul id="device-history"></ul>
     </section>

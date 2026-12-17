@@ -1,3 +1,4 @@
+import { selectAudioProject } from "./maintenance-audio.mjs";
 import {
   addEvent, addPart, installable, installPart, openDeviceProjects,
   rankedCandidates, recordTest, recordUsage, remainingLife,
@@ -39,6 +40,7 @@ function render() {
   list.value = selected;
   const project = all.find(item => item.id === selected);
   details.hidden = !project;
+  selectAudioProject(project?.id);
   if (!project) return;
   document.querySelector("#selected-device").textContent = `${project.name} (${project.kind}) · ${project.id}`;
   configuration.elements.configuration.value = JSON.stringify(project.configuration, null, 2);
@@ -123,4 +125,9 @@ bind(usage, (project, fields) => recordUsage(project, fields.part, fields.amount
 bind(document.querySelector("#device-part"), addPart, true);
 bind(test, (project, fields) => recordTest(project, fields.candidate, fields.outcome, fields.notes), true);
 bind(install, (project, fields) => installPart(project, fields.candidate, fields.confirm === "on"));
+bind(document.querySelector("#device-leak"), (project, fields) => {
+  const after = fields.after === "" ? "not recorded" : `${fields.after} ${fields.unit}`;
+  addEvent(project, "Ultrasonic leak check",
+    `${fields.location} · ${fields.probe} · Before: ${fields.before} ${fields.unit} · After: ${after} · ${fields.conditions}`);
+}, true);
 run(() => {}, "");
