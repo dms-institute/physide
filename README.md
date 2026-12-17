@@ -5,6 +5,8 @@ configurator, the Hardware Repository catalog, and the published robot roadmap d
 including Small Drone v0.1. The other roadmap packages are concept drafts. [Franklin Studio](https://github.com/dms-institute/franklin) is the
 separate local editor and verification system.
 
+New contributors: see [START_HERE.md](START_HERE.md).
+
 ## Run a local copy
 
 From this checkout:
