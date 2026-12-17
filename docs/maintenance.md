@@ -37,3 +37,17 @@ receiver, a directional housing, and a host-side level meter or audible
 playback. Bench-test known leak and no-leak cases against a commercial detector.
 Record detection range, false positives, and parts cost before deciding on a
 production run. Reference: [DOE compressed-air sourcebook](https://www1.eere.energy.gov/manufacturing/tech_assistance/pdfs/compressed_air_sourcebook.pdf#page=32).
+
+## Worked example (planned): longer flight time for a $15 toy drone
+
+This example shows what Maintenance is for: taking a device someone already owns, modelling it, and producing a verified upgrade with a build guide.
+
+The device is a foldable Wi-Fi camera mini drone sold for about $15. It is flown from the RC FPV app (`com.cooingdv.rcfpv`), and its control connector lives in [DMSI/hardware-control](https://github.com/dms-institute/hardware-control).
+
+1. **Record the device.** Create a Drone project and weigh the drone with and without its battery. Record the motors, props, battery (cell count, mAh, connector, size, weight) and a baseline hover time. Battery voltage logged through `hwctl` can be added once the drone reports it.
+2. **Model it in Franklin Classical.** Enter mass, prop size and motor data. Calibrate the hover-power model against the measured flight time.
+3. **Compare replacement batteries in the battery slot.** Candidates must fit the bay and connector, match the cell count, and stay within the discharge rating, the motors' current and the drone's thrust margin. Rank them by predicted flight time. Extra capacity adds weight, so the best candidate is usually a modest step up rather than the largest pack that fits.
+4. **Test and install.** Run a tethered or low hover test with the new battery and record its flight time against the prediction. Then confirm the installation in the replacement workflow.
+5. **Publish the build guide.** Include the parts list with links and prices, the wiring or connector changes, fit photos, the measured before/after flight time, and safety notes on LiPo handling, charging and connector polarity.
+
+Status: waiting for the drone's measurements and battery details.
