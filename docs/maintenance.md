@@ -50,4 +50,8 @@ The device is a foldable Wi-Fi camera mini drone sold for about $15. It is flown
 4. **Test and install.** Run a tethered or low hover test with the new battery and record its flight time against the prediction. Then confirm the installation in the replacement workflow.
 5. **Publish the build guide.** Include the parts list with links and prices, the wiring or connector changes, fit photos, the measured before/after flight time, and safety notes on LiPo handling, charging and connector polarity.
 
-Status: waiting for the drone's measurements and battery details.
+Box specifications: 1S 3.7 V 600 mAh Li-ion (2.2 Wh), about 6 minutes of flight, charged over Micro USB at up to 5 V/1 A, 720p camera, 2.4 GHz Wi-Fi.
+
+First estimate, using an assumed 100 g drone and a 16 g battery (both still to be weighed): average draw is about 4–5 A, which is roughly 8C for a 600 mAh cell. An 800–1000 mAh 1S pack of the same high-discharge type could give about 7.5–9 minutes. Packs much larger than that probably add more weight than the motors can carry well.
+
+Status: waiting for the drone's weights, the battery's size and connector, and a measured hover time.
