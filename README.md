@@ -1,9 +1,14 @@
 # PhysIDE
 
-This repository contains the public PhysIDE website, its browser-based Drones
-configurator, the Hardware Repository catalog, and the published robot roadmap designs,
-including Small Drone v0.1. The other roadmap packages are concept drafts. [Franklin Studio](https://github.com/dms-institute/franklin) is the
-separate local editor and verification system.
+PhysIDE is the workspace for designing, building, testing, and maintaining
+physical devices. [Franklin](https://git.dmsinstitute.org/DMSI/franklin) is the
+engineering engine that PhysIDE can use for modeling, simulation, and verification.
+
+This repository contains the public PhysIDE website, the browser-based Drones
+configurator, the Hardware Repository catalog, and the [Maintenance part-life
+calculator](public/maintenance/index.html). The published roadmap includes Small
+Drone v0.1 and other concept designs. See the [Maintenance workflow](docs/maintenance.md)
+for device records, replacement testing, and the Franklin integration boundary.
 
 New contributors: see [START_HERE.md](START_HERE.md).
 

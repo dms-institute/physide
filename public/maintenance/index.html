@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Part life · PhysIDE Maintenance</title>
+  <link rel="stylesheet" href="/static/site/physide.css">
+  <script type="module" src="/static/site/maintenance.mjs"></script>
+</head>
+<body class="public-site">
+<header class="site-head">
+  <a class="wordmark" href="/">PhysIDE</a>
+  <nav class="site-nav" aria-label="Main">
+    <a href="/drones/">Drones</a>
+    <a href="/designs/">Designs</a>
+    <a href="/maintenance/" aria-current="page">Maintenance</a>
+    <a href="/roadmap/">Roadmap</a>
+  </nav>
+</header>
+<main class="site-main submission-main">
+  <h1>Estimate remaining part life</h1>
+  <p class="lede">Compare operating hours until service for an installed part and an optional replacement on any device.</p>
+  <div class="submission-content">
+    <form id="part-life" autocomplete="off">
+      <label>Device or project <input name="device" type="text" maxlength="120" autocomplete="off"></label>
+      <fieldset class="maintenance-part">
+        <legend>Installed part</legend>
+        <label>Part name <input name="installedName" type="text" maxlength="120"></label>
+        <label>Documented service interval (hours) <input name="installedInterval" type="number" min="0.01" max="1000000000" step="any" required></label>
+        <label>Operating hours since installation or last service <input name="installedUsed" type="number" min="0" max="1000000000" step="any" required></label>
+      </fieldset>
+      <details id="replacement">
+        <summary>Compare a replacement part</summary>
+        <fieldset class="maintenance-part" disabled>
+          <legend>Replacement part</legend>
+          <label>Part name <input name="replacementName" type="text" maxlength="120"></label>
+          <label>Documented service interval (hours) <input name="replacementInterval" type="number" min="0.01" max="1000000000" step="any" required></label>
+          <label>Operating hours already used <input name="replacementUsed" type="number" min="0" max="1000000000" step="any" value="0" required></label>
+        </fieldset>
+      </details>
+      <button class="button button-primary" type="button" id="estimate-part-life" disabled>Estimate remaining hours</button>
+      <div id="part-life-result" role="status" aria-live="polite"></div>
+    </form>
+    <p>For a fair comparison, use parts that fit the same application and service intervals for the same operating conditions. Actual wear depends on condition and duty cycle. Inputs stay in this tab.</p>
+  </div>
+</main>
+</body>
+</html>

@@ -224,6 +224,11 @@
 .submission-content .permission { display: flex; align-items: baseline; gap: .5rem; font-weight: 400; }
 .submission-content button { justify-self: start; }
 .submission-content #status { overflow-wrap: anywhere; }
+.maintenance-part { display: grid; gap: .85rem; min-width: 0; border: 1px solid var(--rule); border-radius: 6px; }
+.maintenance-part legend { font-weight: 600; }
+#part-life input { display: block; box-sizing: border-box; width: 100%; margin-top: .35rem; padding: .55rem; font: inherit; }
+#part-life-result:empty { display: none; }
+#part-life-result p { overflow-wrap: anywhere; }
 .spec-main { max-width: 58rem; overflow-wrap: anywhere; }
 .spec-main h2 { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1.2rem; }
 .spec-main pre, .package-site pre { overflow: auto; max-width: 100%; padding: .8rem 1rem; border: 1px solid var(--rule); border-radius: 5px; background: #eef0f2; font-size: .83rem; }
