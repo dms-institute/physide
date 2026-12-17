@@ -4,24 +4,17 @@ Maintenance is a PhysIDE module for servicing physical devices. The same workflo
 
 ## Device projects
 
-Assign each physical unit a private project with an opaque random ID. Units of the same make and model each have their own history. Store actual service records, identifiers such as VINs and serial numbers, and raw measurements in the access-controlled project store. The ID is a reference. The store must enforce authorization independently.
+Maintenance uses a local-only browser store. Each device gets a random project ID and its own configuration, parts and service history. Open the same PhysIDE origin in the same browser profile to reopen it. Access depends on the security of that browser profile. Clearing site data removes the records. Hosted private project storage is pending.
 
-Reference Franklin device packages, designs, and parts by revision. Maintain the history of the individual unit when a design revision changes.
+From Franklin Auto, open Maintenance for a vehicle. Copy the vehicle configuration JSON into the project and save it. To restore the configuration in Auto, reopen the project and copy its saved JSON back to Auto. The link carries only the device type.
 
 ## Replacement workflow
 
-1. Record the symptom, installed configuration, and baseline measurements.
-2. Record the original and candidate part numbers, compatibility requirements, and supporting evidence.
-3. Record installation and the resulting configuration.
-4. Repeat the baseline test under comparable conditions. Record the procedure, measurements, expected result, and outcome.
-5. Record whether the replacement was accepted, needs another test, or was reverted. Preserve the original record and prior test results.
+1. Record the installed part and add usage or service events to the project.
+2. Propose replacements in the same slot and service unit. Enter the fit and load evidence and verify the applicable constraints to include a candidate in the ranking.
+3. Record a test with its conditions, measurements and outcome.
+4. Confirm installation explicitly. The most recent test must pass and the compatibility verification must be recorded. The removed part and test history remain attached to the project.
 
 ## Service-life comparison
 
-The browser calculator compares operating hours remaining against a documented service interval. Comparisons assume compatible parts and equivalent duty. The calculator uses the entered hours in the current tab.
-
-A future Franklin integration can screen candidates for fit and operating loads, rank compatible choices by comparable service-life evidence, and incorporate measured service history. Keep the source, revision, duty cycle, and evidence status with each estimate. A service interval is a maintenance threshold.
-
-## First integrated workflow
-
-Use one car repair in Franklin Auto to exercise a private device project, an installed part, a replacement candidate, a service event, and a repeatable before-and-after test. The current calculator and Auto workspace are the first user-facing tools. Persistent device records and automatic candidate selection are future implementation work.
+The workspace ranks candidates in each slot by documented service interval less recorded usage in the same unit. Each estimate displays the interval basis, its source and recorded usage. The separate calculator supports quick hours-only comparisons.

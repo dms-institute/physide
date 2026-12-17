@@ -6,19 +6,81 @@
   <title>Part life · PhysIDE Maintenance</title>
   <link rel="stylesheet" href="/static/site/physide.css">
   <script type="module" src="/static/site/maintenance.mjs"></script>
+  <script type="module" src="/static/site/device-workspace.mjs"></script>
 </head>
 <body class="public-site">
 <header class="site-head">
   <a class="wordmark" href="/">PhysIDE</a>
   <nav class="site-nav" aria-label="Main">
     <a href="/drones/">Drones</a>
+    <a href="http://127.0.0.1:8788/modules/auto">Franklin Auto</a>
     <a href="/designs/">Designs</a>
     <a href="/maintenance/" aria-current="page">Maintenance</a>
     <a href="/roadmap/">Roadmap</a>
   </nav>
 </header>
 <main class="site-main submission-main">
-  <h1>Estimate remaining part life</h1>
+  <h1>Maintenance</h1>
+  <section class="submission-content" aria-labelledby="device-project-title">
+    <h2 id="device-project-title">Device projects</h2>
+    <p>Local only. Records stay in this browser profile on this device. Anyone with access to the profile can read them.</p>
+    <form id="new-device" autocomplete="off">
+      <label>Device name <input name="name" required maxlength="120"></label>
+      <label>Device type
+        <select name="kind"><option value="device">Other device</option><option value="vehicle">Vehicle</option></select>
+      </label>
+      <button type="submit">Create project</button>
+    </form>
+    <label>Reopen project <select id="device-list"><option value="">Choose a project</option></select></label>
+    <p id="device-status" role="status"></p>
+    <section id="device-details" hidden>
+      <h3 id="selected-device"></h3>
+      <form id="device-configuration" autocomplete="off">
+        <label>Configuration JSON <textarea name="configuration" rows="5" required></textarea></label>
+        <button type="submit">Save configuration</button>
+      </form>
+      <form id="device-event" autocomplete="off">
+        <label>Record type <select name="kind"><option value="usage">Usage</option><option value="service">Service</option></select></label>
+        <label>Record details <textarea name="notes" required></textarea></label>
+        <button type="submit">Add record</button>
+      </form>
+      <form id="device-usage" autocomplete="off">
+        <label>Installed part <select name="part" required></select></label>
+        <label>Additional usage in the part’s service unit <input name="amount" type="number" min="0.000001" step="any" required></label>
+        <button type="submit">Record part usage</button>
+      </form>
+      <form id="device-part" autocomplete="off">
+        <h4>Record an installed part or propose a replacement</h4>
+        <label>Part name or number <input name="name" required maxlength="120"></label>
+        <label>Slot or application <input name="slot" required maxlength="120"></label>
+        <label>Service interval unit <select name="unit"><option value="hours">Operating hours</option><option value="km">Kilometres</option><option value="mi">Miles</option><option value="cycles">Cycles</option></select></label>
+        <label>Service interval <input name="interval" type="number" min="0.000001" step="any" required></label>
+        <label>Recorded usage in the same unit <input name="used" type="number" min="0" step="any" value="0" required></label>
+        <label>Service interval basis <select name="basis"><option value="rated life">Rated life</option><option value="test evidence">Test evidence</option></select></label>
+        <label>Source and operating conditions <textarea name="source" required></textarea></label>
+        <label>Fit, load limits and other compatibility evidence <textarea name="compatibility"></textarea></label>
+        <label><input name="compatible" type="checkbox"> I verified the candidate meets the applicable constraints</label>
+        <label>Record as <select name="role"><option value="installed">Currently installed part</option><option value="candidate">Replacement candidate</option></select></label>
+        <button type="submit">Save part</button>
+      </form>
+      <h4>Installed parts and ranked replacements</h4>
+      <div id="device-ranking"></div>
+      <form id="device-test" autocomplete="off">
+        <label>Candidate <select name="candidate" required></select></label>
+        <label>Test procedure, conditions and measurements <textarea name="notes" required></textarea></label>
+        <label>Result <select name="outcome" required><option value="">Choose a result</option><option value="pass">Pass</option><option value="fail">Fail</option></select></label>
+        <button type="submit">Record test</button>
+      </form>
+      <form id="device-install" autocomplete="off">
+        <label>Tested candidate <select name="candidate" required></select></label>
+        <label><input name="confirm" type="checkbox" required> I confirm this replacement was installed</label>
+        <button type="submit">Confirm installation</button>
+      </form>
+      <h4>Service history</h4>
+      <ul id="device-history"></ul>
+    </section>
+  </section>
+  <h2>Estimate remaining part life</h2>
   <p class="lede">Compare operating hours until service for an installed part and an optional replacement on any device.</p>
   <div class="submission-content">
     <form id="part-life" autocomplete="off">
