@@ -18,7 +18,7 @@ Open http://localhost:8080. To self-host, publish `public/` on any static HTTPS 
 - [hardware/small-drone-v0.1/](hardware/small-drone-v0.1/): Franklin assembly, STEP, DXF, STL, harness and manufacturing files.
 - `scripts/`: `check-site.py` plus the render scripts (`render-hwr.py`, `update-hwr-renders.py`, `export-hwr-scenes.py`), which need a Franklin environment.
 
-Settled: Small Drone v0.1 is a published prototype with `physical_validation: false`. Open: the other roadmap packages are concept drafts, and nothing here has been flight-validated.
+Settled: Small Drone v0.1 is a published prototype with `physical_validation: false`. Open: the other roadmap packages in this repository are v0.1 concept drafts, and nothing here has been flight-validated. The live [Hardware Repository](https://physide.org/designs) carries later revisions, including the Small Drone v0.3 flight design.
 
 ## Good first tasks
 
